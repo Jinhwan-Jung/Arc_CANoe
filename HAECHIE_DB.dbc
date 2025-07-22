@@ -1,0 +1,714 @@
+VERSION ""
+
+
+NS_ : 
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_:
+
+
+BO_ 3221225472 VECTOR__INDEPENDENT_SIG_MSG: 0 Vector__XXX
+ SG_ Z_Count_Copy_1 : 0|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Z_Secu : 0|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Z_Sess : 0|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Inline_End_Ok : 0|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Inline_End_Flag : 0|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Inline_Start_Flag : 0|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Inline_WaitCnt : 0|16@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Inline_Stat : 0|8@1+ (1,0) [0|0] "" Vector__XXX
+
+BO_ 2012 DiagLog_Rsp_7DC: 8 Vector__XXX
+ SG_ Data7 : 56|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data6 : 48|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data5 : 40|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data4 : 32|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data3 : 24|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data2 : 16|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data1 : 8|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data0 : 0|8@1- (1,0) [0|0] "" Vector__XXX
+
+BO_ 2004 DiagLog_Req_7D4: 8 Vector__XXX
+ SG_ Data7 : 56|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data6 : 48|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data5 : 40|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data4 : 32|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data3 : 24|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data2 : 16|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data1 : 8|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data0 : 0|8@1- (1,0) [0|0] "" Vector__XXX
+
+BO_ 2011 DiagLog_Rsp_7DB: 8 Vector__XXX
+ SG_ Data7 : 56|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data6 : 48|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data5 : 40|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data4 : 32|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data3 : 24|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data2 : 16|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data1 : 8|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data0 : 0|8@1- (1,0) [0|0] "" Vector__XXX
+
+BO_ 2003 DiagLog_Req_7D3: 8 Vector__XXX
+ SG_ Data7 : 56|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data6 : 48|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data5 : 40|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data4 : 32|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data3 : 24|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data2 : 16|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data1 : 8|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data0 : 0|8@1- (1,0) [0|0] "" Vector__XXX
+
+BO_ 1577 DiagLog_Rsp_629: 8 Vector__XXX
+ SG_ Data7 : 56|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data6 : 48|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data5 : 40|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data4 : 32|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data3 : 24|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data2 : 16|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data1 : 8|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data0 : 0|8@1- (1,0) [0|0] "" Vector__XXX
+
+BO_ 1705 DiagLog_Req_6A9: 8 Vector__XXX
+ SG_ Data7 : 56|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data6 : 48|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data5 : 40|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data4 : 32|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data3 : 24|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data2 : 16|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data1 : 8|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data0 : 0|8@1- (1,0) [0|0] "" Vector__XXX
+
+BO_ 1791 DiagLog_Func_6FF: 8 Vector__XXX
+ SG_ Data7 : 56|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data6 : 48|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data5 : 40|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data4 : 32|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data3 : 24|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data2 : 16|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data1 : 8|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data0 : 0|8@1- (1,0) [0|0] "" Vector__XXX
+
+BO_ 1563 DiagLog_Rsp_61B: 8 Vector__XXX
+ SG_ Data7 : 56|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Data6 : 48|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Data5 : 40|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Data4 : 32|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Data3 : 24|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Data2 : 16|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Data1 : 8|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Data0 : 0|8@1+ (1,0) [0|0] "" Vector__XXX
+
+BO_ 1674 DiagLog_Req_68A: 8 Vector__XXX
+ SG_ Data7 : 56|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data6 : 48|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data5 : 40|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data4 : 32|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data3 : 24|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data2 : 16|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data1 : 8|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data0 : 0|8@1- (1,0) [0|0] "" Vector__XXX
+
+BO_ 1992 DiagLog_Rsp_7C8: 8 Vector__XXX
+ SG_ Data7 : 56|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data6 : 48|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data5 : 40|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data4 : 32|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data3 : 24|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data2 : 16|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data1 : 8|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data0 : 0|8@1- (1,0) [0|0] "" Vector__XXX
+
+BO_ 1984 DiagLog_Req_7C0: 8 Vector__XXX
+ SG_ Data7 : 56|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data6 : 48|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data5 : 40|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data4 : 32|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data3 : 24|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data2 : 16|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data1 : 8|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data0 : 0|8@1- (1,0) [0|0] "" Vector__XXX
+
+BO_ 1792 DiagLog_Func_700: 8 Vector__XXX
+ SG_ Data7 : 56|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data6 : 48|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data5 : 40|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data4 : 32|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data3 : 24|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data2 : 16|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data1 : 8|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data0 : 0|8@1- (1,0) [0|0] "" Vector__XXX
+
+BO_ 1896 DiagLog_Rsp_768: 8 Vector__XXX
+ SG_ Data7 : 56|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data6 : 48|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data5 : 40|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data4 : 32|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data3 : 24|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data2 : 16|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data1 : 8|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data0 : 0|8@1- (1,0) [0|0] "" Vector__XXX
+
+BO_ 1888 DiagLog_Req_760: 8 Vector__XXX
+ SG_ Data7 : 56|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data6 : 48|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data5 : 40|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data4 : 32|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data3 : 24|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data2 : 16|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data1 : 8|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data0 : 0|8@1- (1,0) [0|0] "" Vector__XXX
+
+BO_ 1450 DiagLog_Rsp_5AA: 8 Vector__XXX
+ SG_ Data7 : 56|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data6 : 48|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data5 : 40|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data4 : 32|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data3 : 24|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data2 : 16|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data1 : 8|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data0 : 0|8@1- (1,0) [0|0] "" Vector__XXX
+
+BO_ 1442 DiagLog_Req_5A2: 8 Vector__XXX
+ SG_ Data7 : 56|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data6 : 48|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data5 : 40|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data4 : 32|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data3 : 24|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data2 : 16|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data1 : 8|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data0 : 0|8@1- (1,0) [0|0] "" Vector__XXX
+
+BO_ 1560 DiagLog_Rsp_618: 8 Vector__XXX
+ SG_ Data7 : 56|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data6 : 48|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data5 : 40|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data4 : 32|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data3 : 24|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data2 : 16|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data1 : 8|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data0 : 0|8@1- (1,0) [0|0] "" Vector__XXX
+
+BO_ 1816 DiagLog_Req_718: 8 Vector__XXX
+ SG_ Data7 : 56|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data6 : 48|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data5 : 40|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data4 : 32|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data3 : 24|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data2 : 16|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data1 : 8|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data0 : 0|8@1- (1,0) [0|0] "" Vector__XXX
+
+BO_ 1750 DIAG_LOG_6D6: 8 Vector__XXX
+ SG_ DcmCdd_S3ServerTimer : 32|32@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Up_Count : 16|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Log_Security : 8|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Log_Session : 0|8@1+ (1,0) [0|0] "" Vector__XXX
+
+BO_ 1840 DiagLog_Rsp_730: 8 Vector__XXX
+ SG_ Data7 : 56|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data6 : 48|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data5 : 40|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data4 : 32|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data3 : 24|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data2 : 16|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data1 : 8|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data0 : 0|8@1- (1,0) [0|0] "" Vector__XXX
+
+BO_ 1824 DiagLog_Req_720: 8 Vector__XXX
+ SG_ Data7 : 56|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data6 : 48|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data5 : 40|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data4 : 32|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data3 : 24|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data2 : 16|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data1 : 8|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data0 : 0|8@1- (1,0) [0|0] "" Vector__XXX
+
+BO_ 2013 DiagLog_Rsp_7DD: 8 Vector__XXX
+ SG_ Data7 : 56|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data6 : 48|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data5 : 40|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data4 : 32|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data3 : 24|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data2 : 16|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data1 : 8|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data0 : 0|8@1- (1,0) [0|0] "" Vector__XXX
+
+BO_ 2005 DiagLog_Req_7D5: 8 Vector__XXX
+ SG_ Data7 : 56|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data6 : 48|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data5 : 40|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data4 : 32|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data3 : 24|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data2 : 16|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data1 : 8|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data0 : 0|8@1- (1,0) [0|0] "" Vector__XXX
+
+BO_ 1421 DiagLog_Rsp_58D: 8 Vector__XXX
+ SG_ Data7 : 56|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data6 : 48|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data5 : 40|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data4 : 32|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data3 : 24|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data2 : 16|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data1 : 8|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data0 : 0|8@1- (1,0) [0|0] "" Vector__XXX
+
+BO_ 1413 DiagLog_Req_585: 8 Vector__XXX
+ SG_ Data7 : 56|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data6 : 48|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data5 : 40|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data4 : 32|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data3 : 24|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data2 : 16|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data1 : 8|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data0 : 0|8@1- (1,0) [0|0] "" Vector__XXX
+
+BO_ 2028 DiagLog_Rsp_7EC: 8 Vector__XXX
+ SG_ Data7 : 56|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data6 : 48|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data5 : 40|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data4 : 32|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data3 : 24|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data2 : 16|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data1 : 8|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data0 : 0|8@1- (1,0) [0|0] "" Vector__XXX
+
+BO_ 2020 DiagLog_Req_7E4: 8 Vector__XXX
+ SG_ Data7 : 56|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data6 : 48|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data5 : 40|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data4 : 32|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data3 : 24|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data2 : 16|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data1 : 8|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data0 : 0|8@1- (1,0) [0|0] "" Vector__XXX
+
+BO_ 1964 DiagLog_Rsp_7AC: 8 Vector__XXX
+ SG_ Data7 : 56|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data6 : 48|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data5 : 40|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data4 : 32|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data3 : 24|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data2 : 16|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data1 : 8|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data0 : 0|8@1- (1,0) [0|0] "" Vector__XXX
+
+BO_ 1956 DiagLog_Req_7A4: 8 Vector__XXX
+ SG_ Data7 : 56|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data6 : 48|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data5 : 40|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data4 : 32|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data3 : 24|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data2 : 16|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data1 : 8|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data0 : 0|8@1- (1,0) [0|0] "" Vector__XXX
+
+BO_ 1675 DiagLog_Rsp_68B: 8 Vector__XXX
+ SG_ Data7 : 56|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data6 : 48|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data5 : 40|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data4 : 32|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data3 : 24|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data2 : 16|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data1 : 8|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data0 : 0|8@1- (1,0) [0|0] "" Vector__XXX
+
+BO_ 1810 DiagLog_Rsp_712: 8 Vector__XXX
+ SG_ Data7 : 56|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data6 : 48|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data5 : 40|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data4 : 32|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data3 : 24|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data2 : 16|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data1 : 8|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data0 : 0|8@1- (1,0) [0|0] "" Vector__XXX
+
+BO_ 1562 DiagLog_Req_61A: 8 Vector__XXX
+ SG_ Data7 : 56|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data6 : 48|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data5 : 40|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data4 : 32|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data3 : 24|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data2 : 16|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data1 : 8|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data0 : 0|8@1- (1,0) [0|0] "" Vector__XXX
+
+BO_ 1794 DiagLog_Req_702: 8 Vector__XXX
+ SG_ Data7 : 56|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data6 : 48|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data5 : 40|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data4 : 32|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data3 : 24|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data2 : 16|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data1 : 8|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data0 : 0|8@1- (1,0) [0|0] "" Vector__XXX
+
+BO_ 1536 DiagLog_Func_600: 8 Vector__XXX
+ SG_ Data7 : 56|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data6 : 48|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data5 : 40|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data4 : 32|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data3 : 24|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data2 : 16|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data1 : 8|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data0 : 0|8@1- (1,0) [0|0] "" Vector__XXX
+
+BO_ 2031 DiagLog_Rsp_7EF: 8 Vector__XXX
+ SG_ Data7 : 56|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data6 : 48|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data5 : 40|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data4 : 32|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data3 : 24|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data2 : 16|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data1 : 8|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data0 : 0|8@1- (1,0) [0|0] "" Vector__XXX
+
+BO_ 2009 DiagLog_Rsp_7D9: 8 Vector__XXX
+ SG_ Data7 : 56|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data6 : 48|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data5 : 40|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data4 : 32|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data3 : 24|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data2 : 16|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data1 : 8|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data0 : 0|8@1- (1,0) [0|0] "" Vector__XXX
+
+BO_ 2023 DiagLog_Req_7E7: 8 Vector__XXX
+ SG_ Data7 : 56|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data6 : 48|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data5 : 40|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data4 : 32|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data3 : 24|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data2 : 16|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data1 : 8|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data0 : 0|8@1- (1,0) [0|0] "" Vector__XXX
+
+BO_ 2001 DiagLog_Req_7D1: 8 Vector__XXX
+ SG_ Data7 : 56|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data6 : 48|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data5 : 40|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data4 : 32|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data3 : 24|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data2 : 16|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data1 : 8|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data0 : 0|8@1- (1,0) [0|0] "" Vector__XXX
+
+BO_ 2047 DiagLog_Func_7FF: 8 Vector__XXX
+ SG_ Data7 : 56|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data6 : 48|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data5 : 40|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data4 : 32|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data3 : 24|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data2 : 16|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data1 : 8|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data0 : 0|8@1- (1,0) [0|0] "" Vector__XXX
+
+BO_ 1653 DiagLog_Rsp_675: 8 Vector__XXX
+ SG_ Data7 : 56|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Data6 : 48|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Data5 : 40|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Data4 : 32|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Data3 : 24|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Data2 : 16|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Data1 : 8|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Data0 : 0|8@1+ (1,0) [0|0] "" Vector__XXX
+
+BO_ 1909 DiagLog_Req_775: 8 Vector__XXX
+ SG_ Data7 : 56|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data6 : 48|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data5 : 40|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data4 : 32|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data3 : 24|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data2 : 16|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data1 : 8|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data0 : 0|8@1- (1,0) [0|0] "" Vector__XXX
+
+BO_ 1985 DiagLog_Rsp_7C1: 8 Vector__XXX
+ SG_ Data7 : 56|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data6 : 48|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data5 : 40|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data4 : 32|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data3 : 24|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data2 : 16|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data1 : 8|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data0 : 0|8@1- (1,0) [0|0] "" Vector__XXX
+
+BO_ 1857 DiagLog_Req_741: 8 Vector__XXX
+ SG_ Data7 : 56|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data6 : 48|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data5 : 40|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data4 : 32|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data3 : 24|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data2 : 16|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data1 : 8|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data0 : 0|8@1- (1,0) [0|0] "" Vector__XXX
+
+BO_ 1969 DiagLog_Rsp_7B1: 8 Vector__XXX
+ SG_ Data7 : 56|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data6 : 48|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data5 : 40|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data4 : 32|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data3 : 24|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data2 : 16|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data1 : 8|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data0 : 0|8@1- (1,0) [0|0] "" Vector__XXX
+
+BO_ 1841 DiagLog_Req_731: 8 Vector__XXX
+ SG_ Data7 : 56|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data6 : 48|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data5 : 40|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data4 : 32|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data3 : 24|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data2 : 16|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data1 : 8|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data0 : 0|8@1- (1,0) [0|0] "" Vector__XXX
+
+BO_ 2030 DiagLog_Rsp_7EE: 8 Vector__XXX
+ SG_ Data7 : 56|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data6 : 48|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data5 : 40|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data4 : 32|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data3 : 24|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data2 : 16|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data1 : 8|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data0 : 0|8@1- (1,0) [0|0] "" Vector__XXX
+
+BO_ 2022 DiagLog_Req_7E6: 8 Vector__XXX
+ SG_ Data7 : 56|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data6 : 48|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data5 : 40|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data4 : 32|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data3 : 24|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data2 : 16|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data1 : 8|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data0 : 0|8@1- (1,0) [0|0] "" Vector__XXX
+
+BO_ 1753 DIAG_LOG_6D9: 8 Vector__XXX
+ SG_ Cal_EndOk_2 : 56|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Cal_End_2 : 48|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Cal_End_OK : 40|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Cal_End : 32|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Cal_Start : 24|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Cal_State : 16|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Cal_Timer : 7|16@0+ (1,0) [0|0] "" Vector__XXX
+
+BO_ 1686 DiagLog_Rsp_696: 8 Vector__XXX
+ SG_ Data7 : 56|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data6 : 48|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data5 : 40|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data4 : 32|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data3 : 24|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data2 : 16|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data1 : 8|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data0 : 0|8@1- (1,0) [0|0] "" Vector__XXX
+
+BO_ 1558 DiagLog_Req_616: 8 Vector__XXX
+ SG_ Data7 : 56|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data6 : 48|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data5 : 40|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data4 : 32|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data3 : 24|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data2 : 16|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data1 : 8|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data0 : 0|8@1- (1,0) [0|0] "" Vector__XXX
+
+BO_ 2015 DiagLog_Func_7DF: 8 Vector__XXX
+ SG_ Data7 : 56|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data6 : 48|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data5 : 40|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data4 : 32|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data3 : 24|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data2 : 16|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data1 : 8|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data0 : 0|8@1- (1,0) [0|0] "" Vector__XXX
+
+BO_ 1880 DiagLog_Rsp_758: 8 Vector__XXX
+ SG_ Data7 : 56|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data6 : 48|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data5 : 40|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data4 : 32|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data3 : 24|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data2 : 16|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data1 : 8|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data0 : 0|8@1- (1,0) [0|0] "" Vector__XXX
+
+BO_ 1537 DiagLog_Func_601: 8 Vector__XXX
+ SG_ Data7 : 56|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data6 : 48|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data5 : 40|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data4 : 32|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data3 : 24|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data2 : 16|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data1 : 8|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data0 : 0|8@1- (1,0) [0|0] "" Vector__XXX
+
+BO_ 1754 DIAG_LOG_6DA: 8 Vector__XXX
+ SG_ Variant_End_Ok : 40|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Variant_End_Flag : 32|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Variant_Start_Flag : 24|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Variant_Wait_Cnt : 8|16@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Variant_Stat : 0|8@1+ (1,0) [0|0] "" Vector__XXX
+
+BO_ 1755 DIAG_LOG_6DB: 8 Vector__XXX
+ SG_ Cal_Timer : 7|16@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ Cal_State : 40|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Cal_Start : 16|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Cal_Result : 48|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Cal_End_OK : 32|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Cal_End : 24|8@1+ (1,0) [0|0] "" Vector__XXX
+
+BO_ 1756 DIAG_LOG_6DC: 8 Vector__XXX
+ SG_ Pedal_BLS : 48|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Pedal_EndOk : 40|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Pedal_Start_Flg : 24|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Pedal_End_flg : 32|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Pedal_Wait_Cnt : 8|16@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Pedal_CAL_Stat : 0|8@1+ (1,0) [0|0] "" Vector__XXX
+
+BO_ 1751 DIAG_LOG_6D7: 8 Vector__XXX
+ SG_ Data7 : 56|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Data6 : 48|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Data5 : 40|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Data4 : 32|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Data3 : 24|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Data2 : 16|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Data1 : 8|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Data0 : 0|8@1+ (1,0) [0|0] "" Vector__XXX
+
+BO_ 1740 DIAG_LOG_6CC: 8 Vector__XXX
+ SG_ Z_PDU_StatMachine_Tx : 32|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Z_PDU_StatMachine : 24|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Up_Count : 16|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Log_Security : 8|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Log_Session : 0|8@1+ (1,0) [0|0] "" Vector__XXX
+
+BO_ 1872 DiagLog_Req_750: 8 Vector__XXX
+ SG_ Data7 : 56|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data6 : 48|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data5 : 40|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data4 : 32|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data3 : 24|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data2 : 16|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data1 : 8|8@1- (1,0) [0|0] "" Vector__XXX
+ SG_ Data0 : 0|8@1- (1,0) [0|0] "" Vector__XXX
+
+BO_ 1757 DIAG_LOG_6DD: 8 Vector__XXX
+ SG_ SAS_CAL_CAN : 40|8@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Cal_Count : 24|16@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ DeCal_Count : 8|16@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Cal_Rsp : 5|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ Cal_Req : 4|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ DeCal_Rsp : 2|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ DeCAL_Req : 0|1@1+ (1,0) [0|0] "" Vector__XXX
+ SG_ CAL_State : 56|1@1+ (1,0) [0|0] "" Vector__XXX
+
+
+
+CM_ BO_ 3221225472 "This is a message for not used signals, created by Vector CANdb++ DBC OLE DB Provider.";
+BA_DEF_ BO_  "VFrameFormat" ENUM  "StandardCAN","ExtendedCAN","reserved","reserved","reserved","reserved","reserved","reserved","reserved","reserved","reserved","reserved","reserved","reserved","StandardCAN_FD","ExtendedCAN_FD";
+BA_DEF_  "BusType" STRING ;
+BA_DEF_ BU_  "NodeLayerModules" STRING ;
+BA_DEF_ BU_  "ECU" STRING ;
+BA_DEF_ BU_  "CANoeJitterMax" INT 0 0;
+BA_DEF_ BU_  "CANoeJitterMin" INT 0 0;
+BA_DEF_ BU_  "CANoeDrift" INT 0 0;
+BA_DEF_ BU_  "CANoeStartDelay" INT 0 0;
+BA_DEF_DEF_  "VFrameFormat" "ExtendedCAN_FD";
+BA_DEF_DEF_  "BusType" "";
+BA_DEF_DEF_  "NodeLayerModules" "";
+BA_DEF_DEF_  "ECU" "";
+BA_DEF_DEF_  "CANoeJitterMax" 0;
+BA_DEF_DEF_  "CANoeJitterMin" 0;
+BA_DEF_DEF_  "CANoeDrift" 0;
+BA_DEF_DEF_  "CANoeStartDelay" 0;
+BA_ "BusType" "CAN FD";
+BA_ "VFrameFormat" BO_ 2012 14;
+BA_ "VFrameFormat" BO_ 2004 0;
+BA_ "VFrameFormat" BO_ 2011 0;
+BA_ "VFrameFormat" BO_ 2003 0;
+BA_ "VFrameFormat" BO_ 1577 14;
+BA_ "VFrameFormat" BO_ 1705 14;
+BA_ "VFrameFormat" BO_ 1791 14;
+BA_ "VFrameFormat" BO_ 1563 0;
+BA_ "VFrameFormat" BO_ 1674 0;
+BA_ "VFrameFormat" BO_ 1992 0;
+BA_ "VFrameFormat" BO_ 1984 0;
+BA_ "VFrameFormat" BO_ 1792 0;
+BA_ "VFrameFormat" BO_ 1896 0;
+BA_ "VFrameFormat" BO_ 1888 0;
+BA_ "VFrameFormat" BO_ 1450 0;
+BA_ "VFrameFormat" BO_ 1442 0;
+BA_ "VFrameFormat" BO_ 1560 0;
+BA_ "VFrameFormat" BO_ 1816 0;
+BA_ "VFrameFormat" BO_ 1750 0;
+BA_ "VFrameFormat" BO_ 1840 0;
+BA_ "VFrameFormat" BO_ 1824 0;
+BA_ "VFrameFormat" BO_ 2013 0;
+BA_ "VFrameFormat" BO_ 2005 0;
+BA_ "VFrameFormat" BO_ 1421 0;
+BA_ "VFrameFormat" BO_ 1413 0;
+BA_ "VFrameFormat" BO_ 2028 0;
+BA_ "VFrameFormat" BO_ 2020 0;
+BA_ "VFrameFormat" BO_ 1964 0;
+BA_ "VFrameFormat" BO_ 1956 0;
+BA_ "VFrameFormat" BO_ 1675 0;
+BA_ "VFrameFormat" BO_ 1810 0;
+BA_ "VFrameFormat" BO_ 1562 0;
+BA_ "VFrameFormat" BO_ 1794 0;
+BA_ "VFrameFormat" BO_ 1536 0;
+BA_ "VFrameFormat" BO_ 2031 0;
+BA_ "VFrameFormat" BO_ 2009 0;
+BA_ "VFrameFormat" BO_ 2023 0;
+BA_ "VFrameFormat" BO_ 2001 0;
+BA_ "VFrameFormat" BO_ 2047 0;
+BA_ "VFrameFormat" BO_ 1653 0;
+BA_ "VFrameFormat" BO_ 1909 0;
+BA_ "VFrameFormat" BO_ 1985 0;
+BA_ "VFrameFormat" BO_ 1857 0;
+BA_ "VFrameFormat" BO_ 1969 0;
+BA_ "VFrameFormat" BO_ 1841 0;
+BA_ "VFrameFormat" BO_ 2030 14;
+BA_ "VFrameFormat" BO_ 2022 14;
+BA_ "VFrameFormat" BO_ 1753 0;
+BA_ "VFrameFormat" BO_ 1686 0;
+BA_ "VFrameFormat" BO_ 1558 0;
+BA_ "VFrameFormat" BO_ 2015 0;
+BA_ "VFrameFormat" BO_ 1880 0;
+BA_ "VFrameFormat" BO_ 1537 0;
+BA_ "VFrameFormat" BO_ 1754 0;
+BA_ "VFrameFormat" BO_ 1755 0;
+BA_ "VFrameFormat" BO_ 1756 0;
+BA_ "VFrameFormat" BO_ 1751 0;
+BA_ "VFrameFormat" BO_ 1740 0;
+BA_ "VFrameFormat" BO_ 1872 0;
+BA_ "VFrameFormat" BO_ 1757 0;
+
