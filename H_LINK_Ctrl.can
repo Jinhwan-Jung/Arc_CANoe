@@ -21,7 +21,12 @@ variables
     msTimer H_Link_Timer_1000ms;
     
     /* TX Message */
-    message LINK_Set_Req        mLINK_Set_Req;
+    message LINK_Set_Req            mLINK_Set_Req;
+    
+    /* Rx Message */
+    message HAECHIE_A_01_Set_Rsp    mHC_01;
+    message HAECHIE_A_02_Set_Rsp    mHC_02;
+    message HAECHIE_A_03_Set_Rsp    mHC_03;
     
 }
 
@@ -55,7 +60,9 @@ on start
 */
 void Init_GlobalVariable(void)
 {
-    @H_Link::Sel_ID         = 0xFF;
+  //  @H_Link::Tx_En = 1;
+    
+    @H_Link::Sel_ID         = 0x00;
     @H_Link::Auto_CAL       = 0x01;
     
     /*
@@ -80,8 +87,78 @@ on timer H_Link_Timer_1000ms
 
 
 /*
+**********************************************************************************************
+                                버튼 입력 기능 처리 부분 
+**********************************************************************************************
+*/
+/*
+***********************************************
+*     아크 이벤트 리셋 버튼
+***********************************************
+*/
+on sysvar H_Link::ArcRst_Btn
+{
+    if (@H_Link::ArcRst_Btn == 1)
+    {
+        write("Reset button");
+        CanTp_H_Link_ArcReset();
+    }
+}
+
+
+on sysvar HAECHIE::DispClr_Btn
+{
+    if (@HAECHIE::DispClr_Btn == 1)
+    {
+        write("Clear button");
+        HAECHIE_Display_Clear();
+    }
+}
+
+
+/*
+**********************************************************************************************
+                                일반 기능
+**********************************************************************************************
+*/
+void HAECHIE_Display_Clear(void)
+{
+    mHC_01.FW_Ver               = 0;
+    mHC_01.Arc_Alarm_Stat       = 0;
+    mHC_01.IR_Alarm_Stat        = 0;
+    mHC_01.Arc_IR_Type          = 0;
+    mHC_01.IR_Tmp               = 0;
+    mHC_01.IR_Offset_Set_Saved  = 0;
+    mHC_01.IR_Alarm_Set_Saved   = 0;
+    mHC_01.Threshold_Set_Saved  = 0;
+    
+    mHC_02.FW_Ver               = 0;
+    mHC_02.Arc_Alarm_Stat       = 0;
+    mHC_02.IR_Alarm_Stat        = 0;
+    mHC_02.Arc_IR_Type          = 0;
+    mHC_02.IR_Tmp               = 0;
+    mHC_02.IR_Offset_Set_Saved  = 0;
+    mHC_02.IR_Alarm_Set_Saved   = 0;
+    mHC_02.Threshold_Set_Saved  = 0;    
+    
+    mHC_03.FW_Ver               = 0;
+    mHC_03.Arc_Alarm_Stat       = 0;
+    mHC_03.IR_Alarm_Stat        = 0;
+    mHC_03.Arc_IR_Type          = 0;
+    mHC_03.IR_Tmp               = 0;
+    mHC_03.IR_Offset_Set_Saved  = 0;
+    mHC_03.IR_Alarm_Set_Saved   = 0;
+    mHC_03.Threshold_Set_Saved  = 0;
+}
+
+/*
+**********************************************************************************************
+                                CAN Data 송신
+**********************************************************************************************
+*/
+/*
 ******************************************************
-* Tx 할 데이터를 message 변수에 복사한다.
+*   Tx 할 데이터를 message 변수에 복사한다.
 ******************************************************
 */
 void CanTp_H_Link_Ctrl_Tx(void)
@@ -92,12 +169,37 @@ void CanTp_H_Link_Ctrl_Tx(void)
     mLINK_Set_Req.IR_Offset_Val         = @H_Link::IR_Offset;
     mLINK_Set_Req.Threshold_Set_Adc_Val = @H_Link::Threshold_Set;
     mLINK_Set_Req.Arc_Auto_Cal          = @H_Link::Auto_CAL;
+    
+    output(mLINK_Set_Req);
 }
 
+/*
+******************************************************
+*   Tx 할 데이터를 message 변수에 복사한다.
+******************************************************
+*/
+void CanTp_H_Link_ArcReset(void)
+{
+    mLINK_Set_Req.Sel_ID                = 0xFF;
+    mLINK_Set_Req.Arc_Rst               = 0xFF;
+    mLINK_Set_Req.IR_Alarm_Set_Val      = 0;
+    mLINK_Set_Req.IR_Offset_Val         = 0;
+    mLINK_Set_Req.Threshold_Set_Adc_Val = 0;
+    mLINK_Set_Req.Arc_Auto_Cal          = 1;
+    
+    output(mLINK_Set_Req);
+}
+
+
+/*
+******************************************************
+* H Link가 HAECHIE에 설정값을 전달하기 위한 Polling Enable
+******************************************************
+*/
 void H_Link_TxPolling(void)
 {
     if (@H_Link::Tx_En == 1) {
         CanTp_H_Link_Ctrl_Tx();
-        output(mLINK_Set_Req);    
+        
     }
 }

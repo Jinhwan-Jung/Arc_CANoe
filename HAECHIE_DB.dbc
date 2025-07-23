@@ -36,6 +36,42 @@ BS_:
 BU_: HAECHIE_A_ID_01 H_LINK
 
 
+BO_ 675 HAECHIE_A_03_ADC: 8 Vector__XXX
+ SG_ Adc_Raw_Idx : 59|4@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ Adc_Raw_5 : 55|12@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ Adc_Raw_4 : 35|12@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ Adc_Raw_3 : 31|12@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ Adc_Raw_2 : 11|12@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ Adc_Raw_1 : 7|12@0+ (1,0) [0|0] "" Vector__XXX
+
+BO_ 674 HAECHIE_A_02_ADC: 8 Vector__XXX
+ SG_ Adc_Raw_Idx : 59|4@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ Adc_Raw_5 : 55|12@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ Adc_Raw_4 : 35|12@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ Adc_Raw_3 : 31|12@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ Adc_Raw_2 : 11|12@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ Adc_Raw_1 : 7|12@0+ (1,0) [0|0] "" Vector__XXX
+
+BO_ 515 HAECHIE_A_03_Set_Rsp: 8 Vector__XXX
+ SG_ FW_Ver : 63|8@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ Threshold_Set_Saved : 55|8@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ IR_Alarm_Set_Saved : 31|8@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ IR_Offset_Set_Saved : 23|8@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ IR_Tmp : 15|8@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ IR_Alarm_Stat : 1|1@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ Arc_Alarm_Stat : 0|1@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ Arc_IR_Type : 7|1@0+ (1,0) [0|0] "" Vector__XXX
+
+BO_ 514 HAECHIE_A_02_Set_Rsp: 8 Vector__XXX
+ SG_ FW_Ver : 63|8@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ Threshold_Set_Saved : 55|8@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ IR_Alarm_Set_Saved : 31|8@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ IR_Offset_Set_Saved : 23|8@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ IR_Tmp : 15|8@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ IR_Alarm_Stat : 1|1@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ Arc_Alarm_Stat : 0|1@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ Arc_IR_Type : 7|1@0+ (1,0) [0|0] "" Vector__XXX
+
 BO_ 673 HAECHIE_A_01_ADC: 8 HAECHIE_A_ID_01
  SG_ Adc_Raw_Idx : 59|4@0+ (1,0) [0|0] "" Vector__XXX
  SG_ Adc_Raw_5 : 55|12@0+ (1,0) [0|0] "" Vector__XXX
@@ -83,6 +119,10 @@ BA_DEF_DEF_  "CANoeJitterMin" 0;
 BA_DEF_DEF_  "CANoeDrift" 0;
 BA_DEF_DEF_  "CANoeStartDelay" 0;
 BA_ "BusType" "CAN FD";
+BA_ "VFrameFormat" BO_ 675 0;
+BA_ "VFrameFormat" BO_ 674 0;
+BA_ "VFrameFormat" BO_ 515 0;
+BA_ "VFrameFormat" BO_ 514 0;
 BA_ "VFrameFormat" BO_ 673 0;
 BA_ "VFrameFormat" BO_ 258 0;
 BA_ "VFrameFormat" BO_ 513 0;

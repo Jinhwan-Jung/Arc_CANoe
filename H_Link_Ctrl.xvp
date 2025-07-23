@@ -1,6 +1,18 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Panel Type="Vector.CANalyzer.Panels.PanelSerializer, Vector.CANalyzer.Panels.Serializer, Version=19.0.155.0, Culture=neutral, PublicKeyToken=null">
   <Object Type="Vector.CANalyzer.Panels.Runtime.Panel, Vector.CANalyzer.Panels.Common, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null" Name="Panel" ControlName="H_Link_Ctrl">
+    <Object Type="Vector.CANalyzer.Panels.Design.ButtonControl, Vector.CANalyzer.Panels.CommonControls, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null" Name="X1e3af255ed0b4e4ee2eb712eff35e8617173" ControlName="Button 1">
+      <Property Name="Name">X1e3af255ed0b4e4ee2eb712eff35e8617173</Property>
+      <Property Name="Size">62, 56</Property>
+      <Property Name="Location">309, 14</Property>
+      <Property Name="UseWindowsStyle">False</Property>
+      <Property Name="BackColor">128, 172, 215, 229</Property>
+      <Property Name="TabIndex">13</Property>
+      <Property Name="ForeColor">255, 106, 78, 140</Property>
+      <Property Name="Font">Microsoft Sans Serif, 10pt, style=Bold</Property>
+      <Property Name="Text">ARC Reset</Property>
+      <Property Name="SymbolConfiguration">8;16;H_Link;;;ArcRst_Btn;1;;;-1;;;Value;;;0</Property>
+    </Object>
     <Object Type="Vector.CANalyzer.Panels.Design.StartStopControl, Vector.CANalyzer.Panels.CommonControls, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null" Name="Xb4bf9fa9e60cee48e2e9bc2e5673b553e3a3" ControlName="Start Stop Control 1">
       <Property Name="Name">Xb4bf9fa9e60cee48e2e9bc2e5673b553e3a3</Property>
       <Property Name="Size">112, 56</Property>
@@ -39,7 +51,7 @@
       <Property Name="Size">180, 63</Property>
       <Property Name="Location">12, 90</Property>
       <Property Name="BackColor">255, 238, 236, 225</Property>
-      <Property Name="Text" />
+      <Property Name="Text"></Property>
       <Property Name="TabIndex">12</Property>
       <Property Name="UseWindowsStyle">False</Property>
     </Object>
