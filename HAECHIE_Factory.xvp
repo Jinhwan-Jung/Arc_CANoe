@@ -1,0 +1,226 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Panel Type="Vector.CANalyzer.Panels.PanelSerializer, Vector.CANalyzer.Panels.Serializer, Version=19.0.155.0, Culture=neutral, PublicKeyToken=null">
+  <Object Type="Vector.CANalyzer.Panels.Runtime.Panel, Vector.CANalyzer.Panels.Common, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null" Name="Panel" ControlName="HAECHIE Factory">
+    <Object Type="Vector.CANalyzer.Panels.Design.GroupBoxControl, Vector.CANalyzer.Panels.CommonControls, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null" Name="Xc0b5eab2e2899e473be8557e67917ae34bd7" ControlName="Group Box 3">
+      <Object Type="Vector.CANalyzer.Panels.Design.TextBoxControl, Vector.CANalyzer.Panels.CommonControls, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null" Name="X71cf12fbec05fe4bece822de718506bf129a" ControlName="Input/Output Box 6">
+        <Property Name="Name">X71cf12fbec05fe4bece822de718506bf129a</Property>
+        <Property Name="Size">50, 22</Property>
+        <Property Name="Location">93, 79</Property>
+        <Property Name="AlarmGeneralSettings">1;0;0;100</Property>
+        <Property Name="AlarmLowerBkgColor">Salmon</Property>
+        <Property Name="AlarmLowerTextColor">Black</Property>
+        <Property Name="AlarmUpperBkgColor">IndianRed</Property>
+        <Property Name="AlarmUpperTextColor">Black</Property>
+        <Property Name="BoxBorderStyle">FixedSingle</Property>
+        <Property Name="DisplayLabel">Left</Property>
+        <Property Name="BoxFont">Microsoft Sans Serif, 10pt</Property>
+        <Property Name="AlarmLowerFont">Microsoft Sans Serif, 10pt</Property>
+        <Property Name="AlarmUpperFont">Microsoft Sans Serif, 10pt</Property>
+        <Property Name="BoxTextAlign">Right</Property>
+        <Property Name="TabIndex">18</Property>
+        <Property Name="DescriptionText"></Property>
+        <Property Name="ValueDecimalPlaces">0</Property>
+        <Property Name="ValueDisplay">Double</Property>
+        <Property Name="UsedValueTable">RawValue</Property>
+        <Property Name="DescriptionSize">5, 22</Property>
+        <Property Name="SymbolConfiguration">8;2;HAECHIE_DB;HAECHIE_A_ID_01;HAECHIE_A_01_Set_Rsp;FW_Ver;1;CAN1;;-1;;;Value;;;0</Property>
+      </Object>
+      <Object Type="Vector.CANalyzer.Panels.Design.TextBoxControl, Vector.CANalyzer.Panels.CommonControls, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null" Name="X9bf6917de12eee44d9ea10aee72d4908a807" ControlName="Input/Output Box 5">
+        <Property Name="Name">X9bf6917de12eee44d9ea10aee72d4908a807</Property>
+        <Property Name="Size">50, 22</Property>
+        <Property Name="Location">93, 104</Property>
+        <Property Name="AlarmGeneralSettings">1;0;0;100</Property>
+        <Property Name="AlarmLowerBkgColor">Salmon</Property>
+        <Property Name="AlarmLowerTextColor">Black</Property>
+        <Property Name="AlarmUpperBkgColor">IndianRed</Property>
+        <Property Name="AlarmUpperTextColor">Black</Property>
+        <Property Name="BoxBorderStyle">FixedSingle</Property>
+        <Property Name="DisplayLabel">Left</Property>
+        <Property Name="BoxFont">Microsoft Sans Serif, 10pt</Property>
+        <Property Name="AlarmLowerFont">Microsoft Sans Serif, 10pt</Property>
+        <Property Name="AlarmUpperFont">Microsoft Sans Serif, 10pt</Property>
+        <Property Name="BoxTextAlign">Right</Property>
+        <Property Name="TabIndex">17</Property>
+        <Property Name="DescriptionText"></Property>
+        <Property Name="ValueDecimalPlaces">0</Property>
+        <Property Name="ValueDisplay">Double</Property>
+        <Property Name="UsedValueTable">RawValue</Property>
+        <Property Name="DescriptionSize">5, 22</Property>
+        <Property Name="SymbolConfiguration">8;2;HAECHIE_DB;HAECHIE_A_ID_01;HAECHIE_A_01_Set_Rsp;IR_Tmp;1;CAN1;;-1;;;Value;;;0</Property>
+      </Object>
+      <Object Type="Vector.CANalyzer.Panels.Design.StaticTextControl, Vector.CANalyzer.Panels.CommonControls, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null" Name="X2a1418fee3675e4469eb46ae9a96a95c6e15" ControlName="Static Text 6">
+        <Property Name="Name">X2a1418fee3675e4469eb46ae9a96a95c6e15</Property>
+        <Property Name="Size">43, 18</Property>
+        <Property Name="Location">40, 105</Property>
+        <Property Name="Font">Microsoft Sans Serif, 10pt</Property>
+        <Property Name="Text">Temp</Property>
+      </Object>
+      <Object Type="Vector.CANalyzer.Panels.Design.StaticTextControl, Vector.CANalyzer.Panels.CommonControls, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null" Name="X5b222208ea54ee4b4deb642e5666c385c3f8" ControlName="Static Text 5">
+        <Property Name="Name">X5b222208ea54ee4b4deb642e5666c385c3f8</Property>
+        <Property Name="Size">54, 18</Property>
+        <Property Name="Location">40, 80</Property>
+        <Property Name="Font">Microsoft Sans Serif, 10pt</Property>
+        <Property Name="Text">FW Ver</Property>
+      </Object>
+      <Object Type="Vector.CANalyzer.Panels.Design.LEDControl, Vector.CANalyzer.Panels.CommonControls, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null" Name="X76069a4aed039e463fe9619e3ce889716068" ControlName="LED Control 6">
+        <Property Name="Name">X76069a4aed039e463fe9619e3ce889716068</Property>
+        <Property Name="Size">35, 35</Property>
+        <Property Name="Location">107, 38</Property>
+        <Property Name="ReadOnlyControl">True</Property>
+        <Property Name="TabIndex">16</Property>
+        <Property Name="TabStopActive">False</Property>
+        <Property Name="SwitchValuesVTXml">&lt;Version&gt;2&lt;/Version&gt;&lt;Count&gt;2&lt;/Count&gt;&lt;RxValue&gt;0&lt;/RxValue&gt;&lt;LowerUpper&gt;Lower&lt;/LowerUpper&gt;&lt;TxValue&gt;0&lt;/TxValue&gt;&lt;Color&gt;LightGreen&lt;/Color&gt;&lt;RxValue&gt;1&lt;/RxValue&gt;&lt;LowerUpper&gt;Lower&lt;/LowerUpper&gt;&lt;TxValue&gt;1&lt;/TxValue&gt;&lt;Color&gt;Red&lt;/Color&gt;</Property>
+        <Property Name="UsedLEDColorOff">LightGreen</Property>
+        <Property Name="SymbolConfiguration">8;2;HAECHIE_DB;HAECHIE_A_ID_01;HAECHIE_A_01_Set_Rsp;Arc_Alarm_Stat;1;CAN1;;-1;;;Value;;;0</Property>
+      </Object>
+      <Object Type="Vector.CANalyzer.Panels.Design.LEDControl, Vector.CANalyzer.Panels.CommonControls, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null" Name="X4f9952a9ee04ae4879eb67fe8f659e8d09a6" ControlName="LED Control 5">
+        <Property Name="Name">X4f9952a9ee04ae4879eb67fe8f659e8d09a6</Property>
+        <Property Name="Size">35, 35</Property>
+        <Property Name="Location">62, 38</Property>
+        <Property Name="ReadOnlyControl">True</Property>
+        <Property Name="TabIndex">16</Property>
+        <Property Name="TabStopActive">False</Property>
+        <Property Name="SwitchValuesVTXml">&lt;Version&gt;2&lt;/Version&gt;&lt;Count&gt;2&lt;/Count&gt;&lt;RxValue&gt;0&lt;/RxValue&gt;&lt;LowerUpper&gt;Lower&lt;/LowerUpper&gt;&lt;TxValue&gt;0&lt;/TxValue&gt;&lt;Color&gt;LightGreen&lt;/Color&gt;&lt;RxValue&gt;1&lt;/RxValue&gt;&lt;LowerUpper&gt;Lower&lt;/LowerUpper&gt;&lt;TxValue&gt;1&lt;/TxValue&gt;&lt;Color&gt;Red&lt;/Color&gt;</Property>
+        <Property Name="UsedLEDColorOff">LightGreen</Property>
+        <Property Name="SymbolConfiguration">8;2;HAECHIE_DB;HAECHIE_A_ID_01;HAECHIE_A_01_Set_Rsp;Arc_Alarm_Stat;1;CAN1;;-1;;;Value;;;0</Property>
+      </Object>
+      <Object Type="Vector.CANalyzer.Panels.Design.PictureBoxControl, Vector.CANalyzer.Panels.CommonControls, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null" Name="Xab27c238ee8d8e4bdbea8b4eea92eb80e662" ControlName="Picture Box 4">
+        <Property Name="Name">Xab27c238ee8d8e4bdbea8b4eea92eb80e662</Property>
+        <Property Name="Size">149, 146</Property>
+        <Property Name="Location">5, 17</Property>
+        <Property Name="ImageFile">Img\HAECHIE AR.jpg</Property>
+      </Object>
+      <Property Name="Name">Xc0b5eab2e2899e473be8557e67917ae34bd7</Property>
+      <Property Name="Size">161, 169</Property>
+      <Property Name="Location">624, 141</Property>
+      <Property Name="BackColor">255, 242, 242, 242</Property>
+      <Property Name="ForeColor">Blue</Property>
+      <Property Name="Font">Microsoft Sans Serif, 10pt</Property>
+      <Property Name="Text">HAECHIE AR (03)</Property>
+      <Property Name="TabIndex">16</Property>
+      <Property Name="UseWindowsStyle">False</Property>
+    </Object>
+    <Object Type="Vector.CANalyzer.Panels.Design.GroupBoxControl, Vector.CANalyzer.Panels.CommonControls, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null" Name="X60606509e9434e4b19ea89cef18bb1f53f0e" ControlName="Group Box 1">
+      <Object Type="Vector.CANalyzer.Panels.Design.TextBoxControl, Vector.CANalyzer.Panels.CommonControls, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null" Name="Xddcddde2ea8a3e484fe954bee73c742d873b" ControlName="Input/Output Box 2">
+        <Property Name="Name">Xddcddde2ea8a3e484fe954bee73c742d873b</Property>
+        <Property Name="Size">50, 22</Property>
+        <Property Name="Location">93, 79</Property>
+        <Property Name="AlarmGeneralSettings">1;0;0;100</Property>
+        <Property Name="AlarmLowerBkgColor">Salmon</Property>
+        <Property Name="AlarmLowerTextColor">Black</Property>
+        <Property Name="AlarmUpperBkgColor">IndianRed</Property>
+        <Property Name="AlarmUpperTextColor">Black</Property>
+        <Property Name="BoxBorderStyle">FixedSingle</Property>
+        <Property Name="DisplayLabel">Left</Property>
+        <Property Name="BoxFont">Microsoft Sans Serif, 10pt</Property>
+        <Property Name="AlarmLowerFont">Microsoft Sans Serif, 10pt</Property>
+        <Property Name="AlarmUpperFont">Microsoft Sans Serif, 10pt</Property>
+        <Property Name="BoxTextAlign">Right</Property>
+        <Property Name="TabIndex">18</Property>
+        <Property Name="DescriptionText"></Property>
+        <Property Name="ValueDecimalPlaces">0</Property>
+        <Property Name="ValueDisplay">Double</Property>
+        <Property Name="UsedValueTable">RawValue</Property>
+        <Property Name="DescriptionSize">5, 22</Property>
+        <Property Name="SymbolConfiguration">8;2;HAECHIE_DB;HAECHIE_A_ID_01;HAECHIE_A_01_Set_Rsp;FW_Ver;1;CAN1;;-1;;;Value;;;0</Property>
+      </Object>
+      <Object Type="Vector.CANalyzer.Panels.Design.TextBoxControl, Vector.CANalyzer.Panels.CommonControls, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null" Name="X22749f3de5584e4fadea808efac358cc3ab5" ControlName="Input/Output Box 1">
+        <Property Name="Name">X22749f3de5584e4fadea808efac358cc3ab5</Property>
+        <Property Name="Size">50, 22</Property>
+        <Property Name="Location">93, 104</Property>
+        <Property Name="AlarmGeneralSettings">1;0;0;100</Property>
+        <Property Name="AlarmLowerBkgColor">Salmon</Property>
+        <Property Name="AlarmLowerTextColor">Black</Property>
+        <Property Name="AlarmUpperBkgColor">IndianRed</Property>
+        <Property Name="AlarmUpperTextColor">Black</Property>
+        <Property Name="BoxBorderStyle">FixedSingle</Property>
+        <Property Name="DisplayLabel">Left</Property>
+        <Property Name="BoxFont">Microsoft Sans Serif, 10pt</Property>
+        <Property Name="AlarmLowerFont">Microsoft Sans Serif, 10pt</Property>
+        <Property Name="AlarmUpperFont">Microsoft Sans Serif, 10pt</Property>
+        <Property Name="BoxTextAlign">Right</Property>
+        <Property Name="TabIndex">17</Property>
+        <Property Name="DescriptionText"></Property>
+        <Property Name="ValueDecimalPlaces">0</Property>
+        <Property Name="ValueDisplay">Double</Property>
+        <Property Name="UsedValueTable">RawValue</Property>
+        <Property Name="DescriptionSize">5, 22</Property>
+        <Property Name="SymbolConfiguration">8;2;HAECHIE_DB;HAECHIE_A_ID_01;HAECHIE_A_01_Set_Rsp;IR_Tmp;1;CAN1;;-1;;;Value;;;0</Property>
+      </Object>
+      <Object Type="Vector.CANalyzer.Panels.Design.StaticTextControl, Vector.CANalyzer.Panels.CommonControls, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null" Name="Xcadfb557e2a81e4e2cea164ef553a46b9a9a" ControlName="Static Text 2">
+        <Property Name="Name">Xcadfb557e2a81e4e2cea164ef553a46b9a9a</Property>
+        <Property Name="Size">43, 18</Property>
+        <Property Name="Location">40, 105</Property>
+        <Property Name="Font">Microsoft Sans Serif, 10pt</Property>
+        <Property Name="Text">Temp</Property>
+      </Object>
+      <Object Type="Vector.CANalyzer.Panels.Design.StaticTextControl, Vector.CANalyzer.Panels.CommonControls, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null" Name="X5209cd67e9a83e4670e9b40edeb9a5431805" ControlName="Static Text 1">
+        <Property Name="Name">X5209cd67e9a83e4670e9b40edeb9a5431805</Property>
+        <Property Name="Size">54, 18</Property>
+        <Property Name="Location">40, 80</Property>
+        <Property Name="Font">Microsoft Sans Serif, 10pt</Property>
+        <Property Name="Text">FW Ver</Property>
+      </Object>
+      <Object Type="Vector.CANalyzer.Panels.Design.LEDControl, Vector.CANalyzer.Panels.CommonControls, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null" Name="Xbcca71fde4480e4448ebf41e4e8f6320bd33" ControlName="LED Control 4">
+        <Property Name="Name">Xbcca71fde4480e4448ebf41e4e8f6320bd33</Property>
+        <Property Name="Size">35, 35</Property>
+        <Property Name="Location">107, 38</Property>
+        <Property Name="IsVisibleByLoad">False</Property>
+        <Property Name="ReadOnlyControl">True</Property>
+        <Property Name="TabIndex">16</Property>
+        <Property Name="TabStopActive">False</Property>
+        <Property Name="SwitchValuesVTXml">&lt;Version&gt;2&lt;/Version&gt;&lt;Count&gt;2&lt;/Count&gt;&lt;RxValue&gt;0&lt;/RxValue&gt;&lt;LowerUpper&gt;Lower&lt;/LowerUpper&gt;&lt;TxValue&gt;0&lt;/TxValue&gt;&lt;Color&gt;LightGreen&lt;/Color&gt;&lt;RxValue&gt;1&lt;/RxValue&gt;&lt;LowerUpper&gt;Lower&lt;/LowerUpper&gt;&lt;TxValue&gt;1&lt;/TxValue&gt;&lt;Color&gt;Red&lt;/Color&gt;</Property>
+        <Property Name="UsedLEDColorOff">LightGreen</Property>
+        <Property Name="SymbolConfiguration">8;2;HAECHIE_DB;HAECHIE_A_ID_01;HAECHIE_A_01_Set_Rsp;Arc_Alarm_Stat;1;CAN1;;-1;;;Value;;;0</Property>
+      </Object>
+      <Object Type="Vector.CANalyzer.Panels.Design.LEDControl, Vector.CANalyzer.Panels.CommonControls, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null" Name="Xa77f3be3e06d5e4cf7e863be266df9b7146c" ControlName="LED Control 1">
+        <Property Name="Name">Xa77f3be3e06d5e4cf7e863be266df9b7146c</Property>
+        <Property Name="Size">35, 35</Property>
+        <Property Name="Location">62, 38</Property>
+        <Property Name="ReadOnlyControl">True</Property>
+        <Property Name="TabIndex">16</Property>
+        <Property Name="TabStopActive">False</Property>
+        <Property Name="SwitchValuesVTXml">&lt;Version&gt;2&lt;/Version&gt;&lt;Count&gt;2&lt;/Count&gt;&lt;RxValue&gt;0&lt;/RxValue&gt;&lt;LowerUpper&gt;Lower&lt;/LowerUpper&gt;&lt;TxValue&gt;0&lt;/TxValue&gt;&lt;Color&gt;LightGreen&lt;/Color&gt;&lt;RxValue&gt;1&lt;/RxValue&gt;&lt;LowerUpper&gt;Lower&lt;/LowerUpper&gt;&lt;TxValue&gt;1&lt;/TxValue&gt;&lt;Color&gt;Red&lt;/Color&gt;</Property>
+        <Property Name="UsedLEDColorOff">LightGreen</Property>
+        <Property Name="SymbolConfiguration">8;2;HAECHIE_DB;HAECHIE_A_ID_01;HAECHIE_A_01_Set_Rsp;Arc_Alarm_Stat;1;CAN1;;-1;;;Value;;;0</Property>
+      </Object>
+      <Object Type="Vector.CANalyzer.Panels.Design.PictureBoxControl, Vector.CANalyzer.Panels.CommonControls, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null" Name="X2bf246ffee0c5e4d99ebc4de5908259111da" ControlName="Picture Box 3">
+        <Property Name="Name">X2bf246ffee0c5e4d99ebc4de5908259111da</Property>
+        <Property Name="Size">149, 146</Property>
+        <Property Name="Location">5, 17</Property>
+        <Property Name="ImageFile">Img\HAECHIE AR.jpg</Property>
+      </Object>
+      <Property Name="Name">X60606509e9434e4b19ea89cef18bb1f53f0e</Property>
+      <Property Name="Size">161, 169</Property>
+      <Property Name="Location">82, 134</Property>
+      <Property Name="BackColor">255, 242, 242, 242</Property>
+      <Property Name="ForeColor">Blue</Property>
+      <Property Name="Font">Microsoft Sans Serif, 10pt</Property>
+      <Property Name="Text">HAECHOE A (01)</Property>
+      <Property Name="TabIndex">15</Property>
+      <Property Name="UseWindowsStyle">False</Property>
+    </Object>
+    <Object Type="Vector.CANalyzer.Panels.Design.ClockControl, Vector.CANalyzer.Panels.CommonControls, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null" Name="Xccc6c703e90b4e4196e8c78e0433beabea53" ControlName="Clock Control 1">
+      <Property Name="Name">Xccc6c703e90b4e4196e8c78e0433beabea53</Property>
+      <Property Name="Size">164, 50</Property>
+      <Property Name="Location">621, 13</Property>
+      <Property Name="SymbolConfiguration"></Property>
+    </Object>
+    <Object Type="Vector.CANalyzer.Panels.Design.PictureBoxControl, Vector.CANalyzer.Panels.CommonControls, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null" Name="X251fdd8aee118e4fdcea7d2e2a2774aedd83" ControlName="Picture Box 1">
+      <Property Name="Name">X251fdd8aee118e4fdcea7d2e2a2774aedd83</Property>
+      <Property Name="Size">772, 458</Property>
+      <Property Name="Location">13, 112</Property>
+      <Property Name="ImageFile">Img\Factory_1.jpg</Property>
+    </Object>
+    <Object Type="Vector.CANalyzer.Panels.Design.StartStopControl, Vector.CANalyzer.Panels.CommonControls, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null" Name="X87ad645be9adbe4179ea790e9f6477f350b2" ControlName="Start Stop Control 1">
+      <Property Name="Name">X87ad645be9adbe4179ea790e9f6477f350b2</Property>
+      <Property Name="Size">112, 56</Property>
+      <Property Name="Location">13, 13</Property>
+      <Property Name="TabIndex">1</Property>
+    </Object>
+    <Property Name="Name">Panel</Property>
+    <Property Name="Size">789, 575</Property>
+    <Property Name="Location">0, 0</Property>
+    <Property Name="BackColor">White</Property>
+  </Object>
+</Panel>

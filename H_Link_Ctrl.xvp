@@ -1,0 +1,212 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Panel Type="Vector.CANalyzer.Panels.PanelSerializer, Vector.CANalyzer.Panels.Serializer, Version=19.0.155.0, Culture=neutral, PublicKeyToken=null">
+  <Object Type="Vector.CANalyzer.Panels.Runtime.Panel, Vector.CANalyzer.Panels.Common, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null" Name="Panel" ControlName="H_Link_Ctrl">
+    <Object Type="Vector.CANalyzer.Panels.Design.StartStopControl, Vector.CANalyzer.Panels.CommonControls, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null" Name="Xb4bf9fa9e60cee48e2e9bc2e5673b553e3a3" ControlName="Start Stop Control 1">
+      <Property Name="Name">Xb4bf9fa9e60cee48e2e9bc2e5673b553e3a3</Property>
+      <Property Name="Size">112, 56</Property>
+      <Property Name="Location">12, 14</Property>
+      <Property Name="TabIndex">4</Property>
+    </Object>
+    <Object Type="Vector.CANalyzer.Panels.Design.PictureBoxControl, Vector.CANalyzer.Panels.CommonControls, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null" Name="X40bc5bdee0120e41c3e9f1feeefacd9d228a" ControlName="Picture Box 1">
+      <Property Name="Name">X40bc5bdee0120e41c3e9f1feeefacd9d228a</Property>
+      <Property Name="Size">164, 244</Property>
+      <Property Name="Location">207, 90</Property>
+      <Property Name="IsProportional">False</Property>
+      <Property Name="ImageFile">Img\H_LINK.jpg</Property>
+    </Object>
+    <Object Type="Vector.CANalyzer.Panels.Design.GroupBoxControl, Vector.CANalyzer.Panels.CommonControls, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null" Name="X2f3cc97fe3ff4e4761ebf38e0a869fb78b1b" ControlName="Group Box 2">
+      <Object Type="Vector.CANalyzer.Panels.Design.LEDControl, Vector.CANalyzer.Panels.CommonControls, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null" Name="Xf51341b5e43bfe4673eac67e8f73ba323116" ControlName="LED Control 1">
+        <Property Name="Name">Xf51341b5e43bfe4673eac67e8f73ba323116</Property>
+        <Property Name="Size">24, 24</Property>
+        <Property Name="Location">132, 27</Property>
+        <Property Name="ReadOnlyControl">True</Property>
+        <Property Name="TabIndex">3</Property>
+        <Property Name="TabStopActive">False</Property>
+        <Property Name="SwitchValuesVTXml">&lt;Version&gt;2&lt;/Version&gt;&lt;Count&gt;2&lt;/Count&gt;&lt;RxValue&gt;0&lt;/RxValue&gt;&lt;LowerUpper&gt;Lower&lt;/LowerUpper&gt;&lt;TxValue&gt;0&lt;/TxValue&gt;&lt;Color&gt;255, 152, 152, 152&lt;/Color&gt;&lt;RxValue&gt;1&lt;/RxValue&gt;&lt;LowerUpper&gt;Lower&lt;/LowerUpper&gt;&lt;TxValue&gt;1&lt;/TxValue&gt;&lt;Color&gt;Blue&lt;/Color&gt;</Property>
+        <Property Name="UsedLEDColorOn">Blue</Property>
+        <Property Name="SymbolConfiguration">8;16;H_Link;;;Tx_En;1;;;-1;;;Value;;;0</Property>
+      </Object>
+      <Object Type="Vector.CANalyzer.Panels.Design.CheckBoxControl, Vector.CANalyzer.Panels.CommonControls, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null" Name="Xa3078412e6a5ee4813ebe7ced1df70d464db" ControlName="Check Box 1">
+        <Property Name="Name">Xa3078412e6a5ee4813ebe7ced1df70d464db</Property>
+        <Property Name="Size">120, 21</Property>
+        <Property Name="Location">11, 29</Property>
+        <Property Name="Font">Microsoft Sans Serif, 12pt</Property>
+        <Property Name="Text">Link Request</Property>
+        <Property Name="TabIndex">1</Property>
+        <Property Name="SymbolConfiguration">8;16;H_Link;;;Tx_En;1;;;-1;;;Value;;;0</Property>
+      </Object>
+      <Property Name="Name">X2f3cc97fe3ff4e4761ebf38e0a869fb78b1b</Property>
+      <Property Name="Size">180, 63</Property>
+      <Property Name="Location">12, 90</Property>
+      <Property Name="BackColor">255, 238, 236, 225</Property>
+      <Property Name="Text" />
+      <Property Name="TabIndex">12</Property>
+      <Property Name="UseWindowsStyle">False</Property>
+    </Object>
+    <Object Type="Vector.CANalyzer.Panels.Design.GroupBoxControl, Vector.CANalyzer.Panels.CommonControls, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null" Name="Xd2216dafe6ab8e4120e90fae25f6b513df2b" ControlName="Group Box 1">
+      <Object Type="Vector.CANalyzer.Panels.Design.TextBoxControl, Vector.CANalyzer.Panels.CommonControls, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null" Name="X58ed8b41eaab8e4522e9a83ef69d693ca1a2" ControlName="Input/Output Box 1">
+        <Property Name="Name">X58ed8b41eaab8e4522e9a83ef69d693ca1a2</Property>
+        <Property Name="Size">50, 22</Property>
+        <Property Name="Location">116, 85</Property>
+        <Property Name="AlarmGeneralSettings">1;0;0;100</Property>
+        <Property Name="AlarmLowerBkgColor">Salmon</Property>
+        <Property Name="AlarmLowerTextColor">Black</Property>
+        <Property Name="AlarmUpperBkgColor">IndianRed</Property>
+        <Property Name="AlarmUpperTextColor">Black</Property>
+        <Property Name="BoxBorderStyle">FixedSingle</Property>
+        <Property Name="DisplayLabel">Left</Property>
+        <Property Name="BoxFont">Microsoft Sans Serif, 10pt</Property>
+        <Property Name="AlarmLowerFont">Microsoft Sans Serif, 10pt</Property>
+        <Property Name="AlarmUpperFont">Microsoft Sans Serif, 10pt</Property>
+        <Property Name="BoxTextAlign">Right</Property>
+        <Property Name="TabIndex">5</Property>
+        <Property Name="DescriptionText"></Property>
+        <Property Name="ValueDecimalPlaces">0</Property>
+        <Property Name="ValueDisplay">Decimal</Property>
+        <Property Name="UsedValueTable">PhysicalValue</Property>
+        <Property Name="DescriptionSize">5, 22</Property>
+        <Property Name="SymbolConfiguration">8;16;H_Link;;;IR_Tmp_Lv;1;;;-1;;;Value;;;0</Property>
+      </Object>
+      <Object Type="Vector.CANalyzer.Panels.Design.StaticTextControl, Vector.CANalyzer.Panels.CommonControls, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null" Name="X53f43e2aeb0eae4bb3e8b18efdb651338dc7" ControlName="Static Text 5">
+        <Property Name="Name">X53f43e2aeb0eae4bb3e8b18efdb651338dc7</Property>
+        <Property Name="Size">78, 18</Property>
+        <Property Name="Location">14, 85</Property>
+        <Property Name="Font">Microsoft Sans Serif, 10pt, style=Bold</Property>
+        <Property Name="Text">IR Tmp Set</Property>
+      </Object>
+      <Object Type="Vector.CANalyzer.Panels.Design.StaticTextControl, Vector.CANalyzer.Panels.CommonControls, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null" Name="Xd0266d19e90abe4511eb65ee61f0fe41297e" ControlName="Static Text 4">
+        <Property Name="Name">Xd0266d19e90abe4511eb65ee61f0fe41297e</Property>
+        <Property Name="Size">61, 18</Property>
+        <Property Name="Location">14, 140</Property>
+        <Property Name="Font">Microsoft Sans Serif, 10pt</Property>
+        <Property Name="Text">IR Offset</Property>
+      </Object>
+      <Object Type="Vector.CANalyzer.Panels.Design.TextBoxControl, Vector.CANalyzer.Panels.CommonControls, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null" Name="X0236a050ed01ae453deae8becf2eceb24913" ControlName="Input/Output Box 5">
+        <Property Name="Name">X0236a050ed01ae453deae8becf2eceb24913</Property>
+        <Property Name="Size">50, 22</Property>
+        <Property Name="Location">116, 140</Property>
+        <Property Name="AlarmGeneralSettings">1;0;0;100</Property>
+        <Property Name="AlarmLowerBkgColor">Salmon</Property>
+        <Property Name="AlarmLowerTextColor">Black</Property>
+        <Property Name="AlarmUpperBkgColor">IndianRed</Property>
+        <Property Name="AlarmUpperTextColor">Black</Property>
+        <Property Name="BoxBorderStyle">FixedSingle</Property>
+        <Property Name="DisplayLabel">Left</Property>
+        <Property Name="BoxFont">Microsoft Sans Serif, 10pt</Property>
+        <Property Name="AlarmLowerFont">Microsoft Sans Serif, 10pt</Property>
+        <Property Name="AlarmUpperFont">Microsoft Sans Serif, 10pt</Property>
+        <Property Name="BoxTextAlign">Right</Property>
+        <Property Name="TabIndex">4</Property>
+        <Property Name="DescriptionText"></Property>
+        <Property Name="ValueDecimalPlaces">0</Property>
+        <Property Name="ValueDisplay">Decimal</Property>
+        <Property Name="UsedValueTable">PhysicalValue</Property>
+        <Property Name="DescriptionSize">5, 22</Property>
+        <Property Name="SymbolConfiguration">8;16;H_Link;;;IR_Offset;1;;;-1;;;Value;;;0</Property>
+      </Object>
+      <Object Type="Vector.CANalyzer.Panels.Design.StaticTextControl, Vector.CANalyzer.Panels.CommonControls, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null" Name="X6aae7324ef991e493ce8d21ec0b2b51d8fd3" ControlName="Static Text 3">
+        <Property Name="Name">X6aae7324ef991e493ce8d21ec0b2b51d8fd3</Property>
+        <Property Name="Size">65, 18</Property>
+        <Property Name="Location">14, 115</Property>
+        <Property Name="Font">Microsoft Sans Serif, 10pt</Property>
+        <Property Name="Text">Auto CAL</Property>
+      </Object>
+      <Object Type="Vector.CANalyzer.Panels.Design.TextBoxControl, Vector.CANalyzer.Panels.CommonControls, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null" Name="X518de2d1e175de441eeb814e748b22633264" ControlName="Input/Output Box 4">
+        <Property Name="Name">X518de2d1e175de441eeb814e748b22633264</Property>
+        <Property Name="Size">50, 22</Property>
+        <Property Name="Location">116, 115</Property>
+        <Property Name="AlarmGeneralSettings">1;0;0;100</Property>
+        <Property Name="AlarmLowerBkgColor">Salmon</Property>
+        <Property Name="AlarmLowerTextColor">Black</Property>
+        <Property Name="AlarmUpperBkgColor">IndianRed</Property>
+        <Property Name="AlarmUpperTextColor">Black</Property>
+        <Property Name="BoxBorderStyle">FixedSingle</Property>
+        <Property Name="DisplayLabel">Left</Property>
+        <Property Name="BoxFont">Microsoft Sans Serif, 10pt</Property>
+        <Property Name="AlarmLowerFont">Microsoft Sans Serif, 10pt</Property>
+        <Property Name="AlarmUpperFont">Microsoft Sans Serif, 10pt</Property>
+        <Property Name="BoxTextAlign">Right</Property>
+        <Property Name="TabIndex">3</Property>
+        <Property Name="DescriptionText"></Property>
+        <Property Name="ValueDecimalPlaces">0</Property>
+        <Property Name="ValueDisplay">Decimal</Property>
+        <Property Name="UsedValueTable">PhysicalValue</Property>
+        <Property Name="DescriptionSize">5, 22</Property>
+        <Property Name="SymbolConfiguration">8;16;H_Link;;;Auto_CAL;1;;;-1;;;Value;;;0</Property>
+      </Object>
+      <Object Type="Vector.CANalyzer.Panels.Design.StaticTextControl, Vector.CANalyzer.Panels.CommonControls, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null" Name="Xe9b9675be973be4ba7eb4b8e23c5d03cc7e2" ControlName="Static Text 2">
+        <Property Name="Name">Xe9b9675be973be4ba7eb4b8e23c5d03cc7e2</Property>
+        <Property Name="Size">80, 18</Property>
+        <Property Name="Location">14, 62</Property>
+        <Property Name="Font">Microsoft Sans Serif, 10pt, style=Bold</Property>
+        <Property Name="Text">ARC Lv Set</Property>
+      </Object>
+      <Object Type="Vector.CANalyzer.Panels.Design.TextBoxControl, Vector.CANalyzer.Panels.CommonControls, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null" Name="X51c1a6b0e7c4de420beab26ee67d68d77b13" ControlName="Input/Output Box 3">
+        <Property Name="Name">X51c1a6b0e7c4de420beab26ee67d68d77b13</Property>
+        <Property Name="Size">50, 22</Property>
+        <Property Name="Location">116, 57</Property>
+        <Property Name="AlarmGeneralSettings">1;0;0;100</Property>
+        <Property Name="AlarmLowerBkgColor">Salmon</Property>
+        <Property Name="AlarmLowerTextColor">Black</Property>
+        <Property Name="AlarmUpperBkgColor">IndianRed</Property>
+        <Property Name="AlarmUpperTextColor">Black</Property>
+        <Property Name="BoxBorderStyle">FixedSingle</Property>
+        <Property Name="DisplayLabel">Left</Property>
+        <Property Name="BoxFont">Microsoft Sans Serif, 10pt</Property>
+        <Property Name="AlarmLowerFont">Microsoft Sans Serif, 10pt</Property>
+        <Property Name="AlarmUpperFont">Microsoft Sans Serif, 10pt</Property>
+        <Property Name="BoxTextAlign">Right</Property>
+        <Property Name="TabIndex">2</Property>
+        <Property Name="DescriptionText"></Property>
+        <Property Name="ValueDecimalPlaces">0</Property>
+        <Property Name="ValueDisplay">Decimal</Property>
+        <Property Name="UsedValueTable">PhysicalValue</Property>
+        <Property Name="DescriptionSize">5, 22</Property>
+        <Property Name="SymbolConfiguration">8;16;H_Link;;;Threshold_Set;1;;;-1;;;Value;;;0</Property>
+      </Object>
+      <Object Type="Vector.CANalyzer.Panels.Design.StaticTextControl, Vector.CANalyzer.Panels.CommonControls, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null" Name="Xe6563999e2a91e4fe2e8213ea15aa048ee2b" ControlName="Static Text 1">
+        <Property Name="Name">Xe6563999e2a91e4fe2e8213ea15aa048ee2b</Property>
+        <Property Name="Size">65, 18</Property>
+        <Property Name="Location">14, 35</Property>
+        <Property Name="Font">Microsoft Sans Serif, 10pt, style=Bold</Property>
+        <Property Name="Text">Select ID</Property>
+      </Object>
+      <Object Type="Vector.CANalyzer.Panels.Design.TextBoxControl, Vector.CANalyzer.Panels.CommonControls, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null" Name="X24540af4e2acbe45e7ea2f5ea02b7c711209" ControlName="Input/Output Box 2">
+        <Property Name="Name">X24540af4e2acbe45e7ea2f5ea02b7c711209</Property>
+        <Property Name="Size">50, 22</Property>
+        <Property Name="Location">116, 33</Property>
+        <Property Name="AlarmGeneralSettings">1;0;0;100</Property>
+        <Property Name="AlarmLowerBkgColor">Salmon</Property>
+        <Property Name="AlarmLowerTextColor">Black</Property>
+        <Property Name="AlarmUpperBkgColor">IndianRed</Property>
+        <Property Name="AlarmUpperTextColor">Black</Property>
+        <Property Name="BoxBorderStyle">FixedSingle</Property>
+        <Property Name="DisplayLabel">Left</Property>
+        <Property Name="BoxFont">Microsoft Sans Serif, 10pt</Property>
+        <Property Name="AlarmLowerFont">Microsoft Sans Serif, 10pt</Property>
+        <Property Name="AlarmUpperFont">Microsoft Sans Serif, 10pt</Property>
+        <Property Name="BoxTextAlign">Right</Property>
+        <Property Name="TabIndex">1</Property>
+        <Property Name="DescriptionText"></Property>
+        <Property Name="ValueDecimalPlaces">0</Property>
+        <Property Name="ValueDisplay">Decimal</Property>
+        <Property Name="UsedValueTable">PhysicalValue</Property>
+        <Property Name="DescriptionSize">5, 22</Property>
+        <Property Name="SymbolConfiguration">8;16;H_Link;;;Sel_ID;1;;;-1;;;Value;;;0</Property>
+      </Object>
+      <Property Name="Name">Xd2216dafe6ab8e4120e90fae25f6b513df2b</Property>
+      <Property Name="Size">180, 169</Property>
+      <Property Name="Location">12, 165</Property>
+      <Property Name="BackColor">115, 154, 186, 89</Property>
+      <Property Name="ForeColor">255, 106, 78, 140</Property>
+      <Property Name="Font">Microsoft Sans Serif, 12pt</Property>
+      <Property Name="Text">Link Config</Property>
+      <Property Name="TabIndex">11</Property>
+      <Property Name="UseWindowsStyle">False</Property>
+    </Object>
+    <Property Name="Name">Panel</Property>
+    <Property Name="Size">381, 344</Property>
+    <Property Name="Location">0, 0</Property>
+    <Property Name="BackColor">White</Property>
+  </Object>
+</Panel>

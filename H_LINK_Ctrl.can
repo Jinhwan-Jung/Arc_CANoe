@@ -1,0 +1,103 @@
+﻿/*@!Encoding:65001*/
+/*
+***********************************************
+*     2025.07.23
+*     [H Link] 설정 구현
+***********************************************
+*/
+includes
+{
+  
+}
+
+/*
+***********************************************
+*     전역 변수 선언
+***********************************************
+*/
+variables
+{
+    /* 이벤트 변수 */
+    msTimer H_Link_Timer_1000ms;
+    
+    /* TX Message */
+    message LINK_Set_Req        mLINK_Set_Req;
+    
+}
+
+/*
+***********************************************
+*     프로그램 시작 시 초기 설정 
+***********************************************
+*/
+on preStart
+{
+  
+  
+}
+
+/*
+***********************************************
+*     프로그램 시작 시 한 번 실행
+***********************************************
+*/
+on start
+{  
+    Init_GlobalVariable();
+    
+    setTimer(H_Link_Timer_1000ms,  0);
+}
+
+/*
+***********************************************
+*     전역 변수 초기화 
+***********************************************
+*/
+void Init_GlobalVariable(void)
+{
+    @H_Link::Sel_ID         = 0xFF;
+    @H_Link::Auto_CAL       = 0x01;
+    
+    /*
+    @H_Link::ArcRst_Cmd     = 0x00;     // Enable = 0xFF
+    @H_Link::IR_Tmp_Lv      = 0x00;
+    @H_Link::IR_Offset      = 0x00;
+    @H_Link::Threshold_Set  = 0x00;
+    */
+}
+
+/*
+***********************************************
+*     1 msec Call Back Timer Function
+***********************************************
+*/
+on timer H_Link_Timer_1000ms
+{
+    setTimer(H_Link_Timer_1000ms, 1000);       // Call Back Timer Set
+    
+    H_Link_TxPolling();   
+}
+
+
+/*
+******************************************************
+* Tx 할 데이터를 message 변수에 복사한다.
+******************************************************
+*/
+void CanTp_H_Link_Ctrl_Tx(void)
+{
+    mLINK_Set_Req.Sel_ID                = @H_Link::Sel_ID;
+    mLINK_Set_Req.Arc_Rst               = @H_Link::ArcRst_Cmd;
+    mLINK_Set_Req.IR_Alarm_Set_Val      = @H_Link::IR_Tmp_Lv;
+    mLINK_Set_Req.IR_Offset_Val         = @H_Link::IR_Offset;
+    mLINK_Set_Req.Threshold_Set_Adc_Val = @H_Link::Threshold_Set;
+    mLINK_Set_Req.Arc_Auto_Cal          = @H_Link::Auto_CAL;
+}
+
+void H_Link_TxPolling(void)
+{
+    if (@H_Link::Tx_En == 1) {
+        CanTp_H_Link_Ctrl_Tx();
+        output(mLINK_Set_Req);    
+    }
+}
