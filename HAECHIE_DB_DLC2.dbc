@@ -1,0 +1,140 @@
+VERSION ""
+
+
+NS_ : 
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: HAECHIE_A_ID_01 H_LINK
+
+
+BO_ 3221225472 VECTOR__INDEPENDENT_SIG_MSG: 0 Vector__XXX
+ SG_ Adc_Raw_Idx : 0|4@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ Adc_Raw_5 : 0|12@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ Adc_Raw_4 : 0|12@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ Adc_Raw_3 : 0|12@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ Adc_Raw_2 : 0|12@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ Adc_Raw_1 : 0|12@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ Adc_Raw_Idx : 0|4@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ Adc_Raw_5 : 0|12@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ Adc_Raw_4 : 0|12@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ Adc_Raw_3 : 0|12@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ Adc_Raw_2 : 0|12@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ Adc_Raw_1 : 0|12@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ Adc_Raw_Idx : 0|4@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ Adc_Raw_5 : 0|12@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ Adc_Raw_4 : 0|12@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ Adc_Raw_3 : 0|12@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ Adc_Raw_2 : 0|12@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ Adc_Raw_1 : 0|12@0+ (1,0) [0|0] "" Vector__XXX
+
+BO_ 676 HAECHIE_A_04_ADC: 2 Vector__XXX
+ SG_ Adc_Raw_16bit : 7|16@0+ (1,0) [0|0] "" Vector__XXX
+
+BO_ 675 HAECHIE_A_03_ADC: 2 Vector__XXX
+ SG_ Adc_Raw_16bit : 7|16@0+ (1,0) [0|0] "" Vector__XXX
+
+BO_ 674 HAECHIE_A_02_ADC: 2 Vector__XXX
+ SG_ Adc_Raw_16bit : 7|16@0+ (1,0) [0|0] "" Vector__XXX
+
+BO_ 515 HAECHIE_A_03_Set_Rsp: 8 Vector__XXX
+ SG_ FW_Ver : 63|8@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ Threshold_Set_Saved : 55|8@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ IR_Alarm_Set_Saved : 31|8@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ IR_Offset_Set_Saved : 23|8@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ IR_Tmp : 15|8@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ IR_Alarm_Stat : 1|1@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ Arc_Alarm_Stat : 0|1@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ Arc_IR_Type : 7|1@0+ (1,0) [0|0] "" Vector__XXX
+
+BO_ 514 HAECHIE_A_02_Set_Rsp: 8 Vector__XXX
+ SG_ FW_Ver : 63|8@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ Threshold_Set_Saved : 55|8@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ IR_Alarm_Set_Saved : 31|8@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ IR_Offset_Set_Saved : 23|8@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ IR_Tmp : 15|8@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ IR_Alarm_Stat : 1|1@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ Arc_Alarm_Stat : 0|1@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ Arc_IR_Type : 7|1@0+ (1,0) [0|0] "" Vector__XXX
+
+BO_ 673 HAECHIE_A_01_ADC: 2 HAECHIE_A_ID_01
+ SG_ Adc_Raw_16bit : 7|16@0+ (1,0) [0|0] "" Vector__XXX
+
+BO_ 258 LINK_FW_Req: 8 H_LINK
+
+BO_ 513 HAECHIE_A_01_Set_Rsp: 8 HAECHIE_A_ID_01
+ SG_ FW_Ver : 63|8@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ Threshold_Set_Saved : 55|8@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ IR_Alarm_Set_Saved : 31|8@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ IR_Offset_Set_Saved : 23|8@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ IR_Tmp : 15|8@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ IR_Alarm_Stat : 1|1@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ Arc_Alarm_Stat : 0|1@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ Arc_IR_Type : 7|1@0+ (1,0) [0|0] "" Vector__XXX
+
+BO_ 256 LINK_Set_Req: 8 H_LINK
+ SG_ Sel_ID : 63|8@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ Threshold_Set_Adc_Val : 55|8@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ Arc_Auto_Cal : 47|8@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ IR_Offset_Val : 23|8@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ IR_Alarm_Set_Val : 15|8@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ Arc_Rst : 7|8@0+ (1,0) [0|0] "" Vector__XXX
+
+
+
+CM_ BO_ 3221225472 "This is a message for not used signals, created by Vector CANdb++ DBC OLE DB Provider.";
+BA_DEF_ BO_  "VFrameFormat" ENUM  "StandardCAN","ExtendedCAN","reserved","reserved","reserved","reserved","reserved","reserved","reserved","reserved","reserved","reserved","reserved","reserved","StandardCAN_FD","ExtendedCAN_FD";
+BA_DEF_  "BusType" STRING ;
+BA_DEF_ BU_  "NodeLayerModules" STRING ;
+BA_DEF_ BU_  "ECU" STRING ;
+BA_DEF_ BU_  "CANoeJitterMax" INT 0 0;
+BA_DEF_ BU_  "CANoeJitterMin" INT 0 0;
+BA_DEF_ BU_  "CANoeDrift" INT 0 0;
+BA_DEF_ BU_  "CANoeStartDelay" INT 0 0;
+BA_DEF_DEF_  "VFrameFormat" "ExtendedCAN_FD";
+BA_DEF_DEF_  "BusType" "";
+BA_DEF_DEF_  "NodeLayerModules" "";
+BA_DEF_DEF_  "ECU" "";
+BA_DEF_DEF_  "CANoeJitterMax" 0;
+BA_DEF_DEF_  "CANoeJitterMin" 0;
+BA_DEF_DEF_  "CANoeDrift" 0;
+BA_DEF_DEF_  "CANoeStartDelay" 0;
+BA_ "BusType" "CAN FD";
+BA_ "VFrameFormat" BO_ 676 0;
+BA_ "VFrameFormat" BO_ 675 0;
+BA_ "VFrameFormat" BO_ 674 0;
+BA_ "VFrameFormat" BO_ 515 0;
+BA_ "VFrameFormat" BO_ 514 0;
+BA_ "VFrameFormat" BO_ 673 0;
+BA_ "VFrameFormat" BO_ 258 0;
+BA_ "VFrameFormat" BO_ 513 0;
+BA_ "VFrameFormat" BO_ 256 0;
+
