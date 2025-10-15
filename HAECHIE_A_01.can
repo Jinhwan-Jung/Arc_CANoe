@@ -96,7 +96,12 @@ void Get_RealTime(void)
 on message CAN1.0x2A1
 {
     if (this.dir == RX) {
-    
+        if (this.byte(0) & 1) {
+        
+        }
+        else {
+            
+        }
     }
 }
 

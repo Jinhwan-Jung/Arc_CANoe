@@ -60,9 +60,9 @@ on start
 */
 void Init_GlobalVariable(void)
 {
-  //  @H_Link::Tx_En = 1;
+    @H_Link::Tx_En = 1;
     
-    @H_Link::Sel_ID         = 0x00;
+    //@H_Link::Sel_ID         = 0x00;
     @H_Link::Auto_CAL       = 0x01;
     
     /*
@@ -165,6 +165,7 @@ void CanTp_H_Link_Ctrl_Tx(void)
 {
     mLINK_Set_Req.Sel_ID                = @H_Link::Sel_ID;
     mLINK_Set_Req.Arc_Rst               = @H_Link::ArcRst_Cmd;
+  
     mLINK_Set_Req.IR_Alarm_Set_Val      = @H_Link::IR_Tmp_Lv;
     mLINK_Set_Req.IR_Offset_Val         = @H_Link::IR_Offset;
     mLINK_Set_Req.Threshold_Set_Adc_Val = @H_Link::Threshold_Set;
@@ -182,10 +183,11 @@ void CanTp_H_Link_ArcReset(void)
 {
     mLINK_Set_Req.Sel_ID                = 0xFF;
     mLINK_Set_Req.Arc_Rst               = 0xFF;
-    mLINK_Set_Req.IR_Alarm_Set_Val      = 0;
-    mLINK_Set_Req.IR_Offset_Val         = 0;
-    mLINK_Set_Req.Threshold_Set_Adc_Val = 0;
-    mLINK_Set_Req.Arc_Auto_Cal          = 1;
+  
+    mLINK_Set_Req.IR_Alarm_Set_Val      = @H_Link::IR_Tmp_Lv;
+    mLINK_Set_Req.IR_Offset_Val         = @H_Link::IR_Offset;
+    mLINK_Set_Req.Threshold_Set_Adc_Val = @H_Link::Threshold_Set;
+    mLINK_Set_Req.Arc_Auto_Cal          = @H_Link::Auto_CAL;
     
     output(mLINK_Set_Req);
 }

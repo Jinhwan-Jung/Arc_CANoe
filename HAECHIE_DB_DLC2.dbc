@@ -33,7 +33,7 @@ NS_ :
 
 BS_:
 
-BU_: HAECHIE_A_ID_01 H_LINK
+BU_: HAECHIE_A_ID_03 HAECHIE_A_ID_02 HAECHIE_A_ID_01 H_LINK
 
 
 BO_ 3221225472 VECTOR__INDEPENDENT_SIG_MSG: 0 Vector__XXX
@@ -63,7 +63,7 @@ BO_ 675 HAECHIE_A_03_ADC: 2 Vector__XXX
  SG_ Adc_Raw_16bit : 7|16@0+ (1,0) [0|0] "" Vector__XXX
 
 BO_ 674 HAECHIE_A_02_ADC: 2 Vector__XXX
- SG_ Adc_Raw_16bit : 7|16@0+ (1,0) [0|0] "" Vector__XXX
+ SG_ Adc_Raw_16bit : 7|16@0+ (1,0) [0|0] "0" Vector__XXX
 
 BO_ 515 HAECHIE_A_03_Set_Rsp: 8 Vector__XXX
  SG_ FW_Ver : 63|8@0+ (1,0) [0|0] "" Vector__XXX
@@ -108,6 +108,8 @@ BO_ 256 LINK_Set_Req: 8 H_LINK
  SG_ IR_Alarm_Set_Val : 15|8@0+ (1,0) [0|0] "" Vector__XXX
  SG_ Arc_Rst : 7|8@0+ (1,0) [0|0] "" Vector__XXX
 
+BO_TX_BU_ 673 : HAECHIE_A_ID_03,HAECHIE_A_ID_02,HAECHIE_A_ID_01;
+BO_TX_BU_ 513 : HAECHIE_A_ID_03,HAECHIE_A_ID_02,HAECHIE_A_ID_01;
 
 
 CM_ BO_ 3221225472 "This is a message for not used signals, created by Vector CANdb++ DBC OLE DB Provider.";

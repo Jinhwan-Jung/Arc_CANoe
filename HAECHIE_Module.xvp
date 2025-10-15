@@ -17,7 +17,7 @@
       <Property Name="Maximum">4095</Property>
       <Property Name="ValueSize">46, 12</Property>
       <Property Name="OriginValue">0</Property>
-      <Property Name="SymbolConfiguration">8;2;HAECHIE_DB;;HAECHIE_A_03_ADC;Adc_Raw_1;1;CAN1;;-1;;;Value;;;0</Property>
+      <Property Name="SymbolConfiguration">8;2;HAECHIE_DB_DLC2;;HAECHIE_A_03_ADC;Adc_Raw_16bit;1;CAN1;;-1;;;Value;;;0</Property>
     </Object>
     <Object Type="Vector.CANalyzer.Panels.Design.TextBoxControl, Vector.CANalyzer.Panels.CommonControls, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null" Name="Xbe7757c5e2e15e4316ea2f8edb2cca24c7a0" ControlName="Input/Output Box 18">
       <Property Name="Name">Xbe7757c5e2e15e4316ea2f8edb2cca24c7a0</Property>
@@ -41,7 +41,7 @@
       <Property Name="ValueDisplay">Double</Property>
       <Property Name="UsedValueTable">RawValue</Property>
       <Property Name="DescriptionSize">5, 31</Property>
-      <Property Name="SymbolConfiguration">8;2;HAECHIE_DB;;HAECHIE_A_03_ADC;Adc_Raw_1;1;CAN1;;-1;;;Value;;;0</Property>
+      <Property Name="SymbolConfiguration">8;2;HAECHIE_DB_DLC2;;HAECHIE_A_03_ADC;Adc_Raw_16bit;1;CAN1;;-1;;;Value;;;0</Property>
     </Object>
     <Object Type="Vector.CANalyzer.Panels.Design.ProgressBarControl, Vector.CANalyzer.Panels.CommonControls, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null" Name="X838333d1ed4fde4fb0eb34de0f4697569187" ControlName="Progress Bar 2">
       <Property Name="Name">X838333d1ed4fde4fb0eb34de0f4697569187</Property>
@@ -50,7 +50,7 @@
       <Property Name="Maximum">4095</Property>
       <Property Name="ValueSize">46, 12</Property>
       <Property Name="OriginValue">0</Property>
-      <Property Name="SymbolConfiguration">8;2;HAECHIE_DB;;HAECHIE_A_02_ADC;Adc_Raw_1;1;CAN1;;-1;;;Value;;;0</Property>
+      <Property Name="SymbolConfiguration">8;2;HAECHIE_DB_DLC2;;HAECHIE_A_02_ADC;Adc_Raw_16bit;1;CAN1;;-1;;;Value;;;0</Property>
     </Object>
     <Object Type="Vector.CANalyzer.Panels.Design.TextBoxControl, Vector.CANalyzer.Panels.CommonControls, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null" Name="Xacd6d4ebed145e43d6ea628e548da6d90973" ControlName="Input/Output Box 17">
       <Property Name="Name">Xacd6d4ebed145e43d6ea628e548da6d90973</Property>
@@ -74,7 +74,7 @@
       <Property Name="ValueDisplay">Double</Property>
       <Property Name="UsedValueTable">RawValue</Property>
       <Property Name="DescriptionSize">5, 31</Property>
-      <Property Name="SymbolConfiguration">8;2;HAECHIE_DB;;HAECHIE_A_02_ADC;Adc_Raw_1;1;CAN1;;-1;;;Value;;;0</Property>
+      <Property Name="SymbolConfiguration">8;2;HAECHIE_DB_DLC2;;HAECHIE_A_02_ADC;Adc_Raw_16bit;1;CAN1;;-1;;;Value;;;0</Property>
     </Object>
     <Object Type="Vector.CANalyzer.Panels.Design.TextBoxControl, Vector.CANalyzer.Panels.CommonControls, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null" Name="X434b5281eab6ee4cc1e9bdae39717a483331" ControlName="Input/Output Box 16">
       <Property Name="Name">X434b5281eab6ee4cc1e9bdae39717a483331</Property>
@@ -98,16 +98,16 @@
       <Property Name="ValueDisplay">Double</Property>
       <Property Name="UsedValueTable">RawValue</Property>
       <Property Name="DescriptionSize">5, 31</Property>
-      <Property Name="SymbolConfiguration">8;2;HAECHIE_DB;HAECHIE_A_ID_01;HAECHIE_A_01_ADC;Adc_Raw_1;1;CAN1;;-1;;;Value;;;0</Property>
+      <Property Name="SymbolConfiguration">8;2;HAECHIE_DB_DLC2;HAECHIE_A_ID_01;HAECHIE_A_01_ADC;Adc_Raw_16bit;1;CAN1;;-1;;;Value;;;0</Property>
     </Object>
     <Object Type="Vector.CANalyzer.Panels.Design.ProgressBarControl, Vector.CANalyzer.Panels.CommonControls, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null" Name="Xd3ffdaf7e47fce476ae9b4ae3231b61f28e0" ControlName="Progress Bar 1">
       <Property Name="Name">Xd3ffdaf7e47fce476ae9b4ae3231b61f28e0</Property>
       <Property Name="Size">135, 28</Property>
       <Property Name="Location">78, 309</Property>
-      <Property Name="Maximum">4095</Property>
+      <Property Name="Maximum">3300</Property>
       <Property Name="ValueSize">46, 12</Property>
       <Property Name="OriginValue">0</Property>
-      <Property Name="SymbolConfiguration">8;2;HAECHIE_DB;HAECHIE_A_ID_01;HAECHIE_A_01_ADC;Adc_Raw_1;1;CAN1;;-1;;;Value;;;0</Property>
+      <Property Name="SymbolConfiguration">8;2;HAECHIE_DB_DLC2;HAECHIE_A_ID_01;HAECHIE_A_01_ADC;Adc_Raw_16bit;1;CAN1;;-1;;;Value;;;0</Property>
     </Object>
     <Object Type="Vector.CANalyzer.Panels.Design.LEDControl, Vector.CANalyzer.Panels.CommonControls, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null" Name="Xd2c7e180ee1f2e4b7aeb52ce725ef72d43c2" ControlName="LED Control 11">
       <Property Name="Name">Xd2c7e180ee1f2e4b7aeb52ce725ef72d43c2</Property>
@@ -118,7 +118,7 @@
       <Property Name="TabStopActive">False</Property>
       <Property Name="SwitchValuesVTXml">&lt;Version&gt;2&lt;/Version&gt;&lt;Count&gt;2&lt;/Count&gt;&lt;RxValue&gt;0&lt;/RxValue&gt;&lt;LowerUpper&gt;Lower&lt;/LowerUpper&gt;&lt;TxValue&gt;0&lt;/TxValue&gt;&lt;Color&gt;LightGreen&lt;/Color&gt;&lt;RxValue&gt;1&lt;/RxValue&gt;&lt;LowerUpper&gt;Lower&lt;/LowerUpper&gt;&lt;TxValue&gt;1&lt;/TxValue&gt;&lt;Color&gt;Red&lt;/Color&gt;</Property>
       <Property Name="UsedLEDColorOff">LightGreen</Property>
-      <Property Name="SymbolConfiguration">8;2;HAECHIE_DB;HAECHIE_A_ID_01;HAECHIE_A_01_Set_Rsp;Arc_Alarm_Stat;1;CAN1;;-1;;;Value;;;0</Property>
+      <Property Name="SymbolConfiguration">8;2;HAECHIE_DB_DLC2;;HAECHIE_A_03_Set_Rsp;IR_Alarm_Stat;1;CAN1;;-1;;;Value;;;0</Property>
     </Object>
     <Object Type="Vector.CANalyzer.Panels.Design.LEDControl, Vector.CANalyzer.Panels.CommonControls, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null" Name="Xf6ec8c8ceca72e4c26eb5e0ed3a747752197" ControlName="LED Control 10">
       <Property Name="Name">Xf6ec8c8ceca72e4c26eb5e0ed3a747752197</Property>
@@ -129,7 +129,7 @@
       <Property Name="TabStopActive">False</Property>
       <Property Name="SwitchValuesVTXml">&lt;Version&gt;2&lt;/Version&gt;&lt;Count&gt;2&lt;/Count&gt;&lt;RxValue&gt;0&lt;/RxValue&gt;&lt;LowerUpper&gt;Lower&lt;/LowerUpper&gt;&lt;TxValue&gt;0&lt;/TxValue&gt;&lt;Color&gt;LightGreen&lt;/Color&gt;&lt;RxValue&gt;1&lt;/RxValue&gt;&lt;LowerUpper&gt;Lower&lt;/LowerUpper&gt;&lt;TxValue&gt;1&lt;/TxValue&gt;&lt;Color&gt;Red&lt;/Color&gt;</Property>
       <Property Name="UsedLEDColorOff">LightGreen</Property>
-      <Property Name="SymbolConfiguration">8;2;HAECHIE_DB;HAECHIE_A_ID_01;HAECHIE_A_01_Set_Rsp;Arc_Alarm_Stat;1;CAN1;;-1;;;Value;;;0</Property>
+      <Property Name="SymbolConfiguration">8;2;HAECHIE_DB_DLC2;;HAECHIE_A_02_Set_Rsp;IR_Alarm_Stat;1;CAN1;;-1;;;Value;;;0</Property>
     </Object>
     <Object Type="Vector.CANalyzer.Panels.Design.LEDControl, Vector.CANalyzer.Panels.CommonControls, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null" Name="Xb20c79d0e347be4d48e966fe61da857a5e4c" ControlName="LED Control 9">
       <Property Name="Name">Xb20c79d0e347be4d48e966fe61da857a5e4c</Property>
@@ -141,7 +141,7 @@
       <Property Name="TabStopActive">False</Property>
       <Property Name="SwitchValuesVTXml">&lt;Version&gt;2&lt;/Version&gt;&lt;Count&gt;2&lt;/Count&gt;&lt;RxValue&gt;0&lt;/RxValue&gt;&lt;LowerUpper&gt;Lower&lt;/LowerUpper&gt;&lt;TxValue&gt;0&lt;/TxValue&gt;&lt;Color&gt;LightGreen&lt;/Color&gt;&lt;RxValue&gt;1&lt;/RxValue&gt;&lt;LowerUpper&gt;Lower&lt;/LowerUpper&gt;&lt;TxValue&gt;1&lt;/TxValue&gt;&lt;Color&gt;Red&lt;/Color&gt;</Property>
       <Property Name="UsedLEDColorOff">LightGreen</Property>
-      <Property Name="SymbolConfiguration">8;2;HAECHIE_DB;HAECHIE_A_ID_01;HAECHIE_A_01_Set_Rsp;Arc_Alarm_Stat;1;CAN1;;-1;;;Value;;;0</Property>
+      <Property Name="SymbolConfiguration">8;2;HAECHIE_DB_DLC2;HAECHIE_A_ID_03;HAECHIE_A_01_Set_Rsp;IR_Alarm_Stat;1;CAN1;;-1;;;Value;;;0</Property>
     </Object>
     <Object Type="Vector.CANalyzer.Panels.Design.LEDControl, Vector.CANalyzer.Panels.CommonControls, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null" Name="Xccc347a9e65c6e4527e98a0e5a1ee33eae7b" ControlName="LED Control 8">
       <Property Name="Name">Xccc347a9e65c6e4527e98a0e5a1ee33eae7b</Property>
@@ -152,7 +152,7 @@
       <Property Name="TabStopActive">False</Property>
       <Property Name="SwitchValuesVTXml">&lt;Version&gt;2&lt;/Version&gt;&lt;Count&gt;2&lt;/Count&gt;&lt;RxValue&gt;0&lt;/RxValue&gt;&lt;LowerUpper&gt;Lower&lt;/LowerUpper&gt;&lt;TxValue&gt;0&lt;/TxValue&gt;&lt;Color&gt;LightGreen&lt;/Color&gt;&lt;RxValue&gt;1&lt;/RxValue&gt;&lt;LowerUpper&gt;Lower&lt;/LowerUpper&gt;&lt;TxValue&gt;1&lt;/TxValue&gt;&lt;Color&gt;Red&lt;/Color&gt;</Property>
       <Property Name="UsedLEDColorOff">LightGreen</Property>
-      <Property Name="SymbolConfiguration">8;2;HAECHIE_DB;HAECHIE_A_ID_01;HAECHIE_A_01_Set_Rsp;Arc_Alarm_Stat;1;CAN1;;-1;;;Value;;;0</Property>
+      <Property Name="SymbolConfiguration">8;2;HAECHIE_DB_DLC2;;HAECHIE_A_03_Set_Rsp;Arc_Alarm_Stat;1;CAN1;;-1;;;Value;;;0</Property>
     </Object>
     <Object Type="Vector.CANalyzer.Panels.Design.LEDControl, Vector.CANalyzer.Panels.CommonControls, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null" Name="Xaf702c18e791de452ae9ff5e1c06199b987b" ControlName="LED Control 7">
       <Property Name="Name">Xaf702c18e791de452ae9ff5e1c06199b987b</Property>
@@ -163,7 +163,7 @@
       <Property Name="TabStopActive">False</Property>
       <Property Name="SwitchValuesVTXml">&lt;Version&gt;2&lt;/Version&gt;&lt;Count&gt;2&lt;/Count&gt;&lt;RxValue&gt;0&lt;/RxValue&gt;&lt;LowerUpper&gt;Lower&lt;/LowerUpper&gt;&lt;TxValue&gt;0&lt;/TxValue&gt;&lt;Color&gt;LightGreen&lt;/Color&gt;&lt;RxValue&gt;1&lt;/RxValue&gt;&lt;LowerUpper&gt;Lower&lt;/LowerUpper&gt;&lt;TxValue&gt;1&lt;/TxValue&gt;&lt;Color&gt;Red&lt;/Color&gt;</Property>
       <Property Name="UsedLEDColorOff">LightGreen</Property>
-      <Property Name="SymbolConfiguration">8;2;HAECHIE_DB;HAECHIE_A_ID_01;HAECHIE_A_01_Set_Rsp;Arc_Alarm_Stat;1;CAN1;;-1;;;Value;;;0</Property>
+      <Property Name="SymbolConfiguration">8;2;HAECHIE_DB_DLC2;;HAECHIE_A_02_Set_Rsp;Arc_Alarm_Stat;1;CAN1;;-1;;;Value;;;0</Property>
     </Object>
     <Object Type="Vector.CANalyzer.Panels.Design.LEDControl, Vector.CANalyzer.Panels.CommonControls, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null" Name="Xa2ce6094e6f67e40dbe8e7ced1793c6da24c" ControlName="LED Control 6">
       <Property Name="Name">Xa2ce6094e6f67e40dbe8e7ced1793c6da24c</Property>
@@ -193,7 +193,7 @@
         <Property Name="TabStopActive">False</Property>
         <Property Name="SwitchValuesVTXml">&lt;Version&gt;2&lt;/Version&gt;&lt;Count&gt;2&lt;/Count&gt;&lt;RxValue&gt;0&lt;/RxValue&gt;&lt;LowerUpper&gt;Lower&lt;/LowerUpper&gt;&lt;TxValue&gt;0&lt;/TxValue&gt;&lt;Color&gt;LightGreen&lt;/Color&gt;&lt;RxValue&gt;1&lt;/RxValue&gt;&lt;LowerUpper&gt;Lower&lt;/LowerUpper&gt;&lt;TxValue&gt;1&lt;/TxValue&gt;&lt;Color&gt;Red&lt;/Color&gt;</Property>
         <Property Name="UsedLEDColorOff">LightGreen</Property>
-        <Property Name="SymbolConfiguration">8;2;HAECHIE_DB;;HAECHIE_A_03_Set_Rsp;IR_Alarm_Stat;1;CAN1;;-1;;;Value;;;0</Property>
+        <Property Name="SymbolConfiguration">8;2;HAECHIE_DB_DLC2;;HAECHIE_A_03_Set_Rsp;IR_Alarm_Stat;1;CAN1;;-1;;;Value;;;0</Property>
       </Object>
       <Object Type="Vector.CANalyzer.Panels.Design.StaticTextControl, Vector.CANalyzer.Panels.CommonControls, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null" Name="X7d282eb4ebaf9e4acbea042e956f74dcbf6a" ControlName="Static Text 20">
         <Property Name="Name">X7d282eb4ebaf9e4acbea042e956f74dcbf6a</Property>
@@ -361,7 +361,7 @@
         <Property Name="TabStopActive">False</Property>
         <Property Name="SwitchValuesVTXml">&lt;Version&gt;2&lt;/Version&gt;&lt;Count&gt;2&lt;/Count&gt;&lt;RxValue&gt;0&lt;/RxValue&gt;&lt;LowerUpper&gt;Lower&lt;/LowerUpper&gt;&lt;TxValue&gt;0&lt;/TxValue&gt;&lt;Color&gt;LightGreen&lt;/Color&gt;&lt;RxValue&gt;1&lt;/RxValue&gt;&lt;LowerUpper&gt;Lower&lt;/LowerUpper&gt;&lt;TxValue&gt;1&lt;/TxValue&gt;&lt;Color&gt;Red&lt;/Color&gt;</Property>
         <Property Name="UsedLEDColorOff">LightGreen</Property>
-        <Property Name="SymbolConfiguration">8;2;HAECHIE_DB;;HAECHIE_A_03_Set_Rsp;Arc_Alarm_Stat;1;CAN1;;-1;;;Value;;;0</Property>
+        <Property Name="SymbolConfiguration">8;2;HAECHIE_DB_DLC2;;HAECHIE_A_03_Set_Rsp;Arc_Alarm_Stat;1;CAN1;;-1;;;Value;;;0</Property>
       </Object>
       <Property Name="Name">X49e1e69de0008e4776e8204ea5ff81bda3bb</Property>
       <Property Name="Size">200, 207</Property>
@@ -390,7 +390,7 @@
         <Property Name="TabStopActive">False</Property>
         <Property Name="SwitchValuesVTXml">&lt;Version&gt;2&lt;/Version&gt;&lt;Count&gt;2&lt;/Count&gt;&lt;RxValue&gt;0&lt;/RxValue&gt;&lt;LowerUpper&gt;Lower&lt;/LowerUpper&gt;&lt;TxValue&gt;0&lt;/TxValue&gt;&lt;Color&gt;LightGreen&lt;/Color&gt;&lt;RxValue&gt;1&lt;/RxValue&gt;&lt;LowerUpper&gt;Lower&lt;/LowerUpper&gt;&lt;TxValue&gt;1&lt;/TxValue&gt;&lt;Color&gt;Red&lt;/Color&gt;</Property>
         <Property Name="UsedLEDColorOff">LightGreen</Property>
-        <Property Name="SymbolConfiguration">8;2;HAECHIE_DB;;HAECHIE_A_02_Set_Rsp;IR_Alarm_Stat;1;CAN1;;-1;;;Value;;;0</Property>
+        <Property Name="SymbolConfiguration">8;2;HAECHIE_DB_DLC2;;HAECHIE_A_02_Set_Rsp;IR_Alarm_Stat;1;CAN1;;-1;;;Value;;;0</Property>
       </Object>
       <Object Type="Vector.CANalyzer.Panels.Design.StaticTextControl, Vector.CANalyzer.Panels.CommonControls, Version=18.0.150.0, Culture=neutral, PublicKeyToken=null" Name="X1206cfbfeda94e47fdeb1abe20d51f5399bf" ControlName="Static Text 13">
         <Property Name="Name">X1206cfbfeda94e47fdeb1abe20d51f5399bf</Property>
@@ -558,7 +558,7 @@
         <Property Name="TabStopActive">False</Property>
         <Property Name="SwitchValuesVTXml">&lt;Version&gt;2&lt;/Version&gt;&lt;Count&gt;2&lt;/Count&gt;&lt;RxValue&gt;0&lt;/RxValue&gt;&lt;LowerUpper&gt;Lower&lt;/LowerUpper&gt;&lt;TxValue&gt;0&lt;/TxValue&gt;&lt;Color&gt;LightGreen&lt;/Color&gt;&lt;RxValue&gt;1&lt;/RxValue&gt;&lt;LowerUpper&gt;Lower&lt;/LowerUpper&gt;&lt;TxValue&gt;1&lt;/TxValue&gt;&lt;Color&gt;Red&lt;/Color&gt;</Property>
         <Property Name="UsedLEDColorOff">LightGreen</Property>
-        <Property Name="SymbolConfiguration">8;2;HAECHIE_DB;;HAECHIE_A_02_Set_Rsp;Arc_Alarm_Stat;1;CAN1;;-1;;;Value;;;0</Property>
+        <Property Name="SymbolConfiguration">8;2;HAECHIE_DB_DLC2;;HAECHIE_A_02_Set_Rsp;Arc_Alarm_Stat;1;CAN1;;-1;;;Value;;;0</Property>
       </Object>
       <Property Name="Name">Xc8027963e1357e4ee7eb111ea3d93645de44</Property>
       <Property Name="Size">200, 207</Property>
